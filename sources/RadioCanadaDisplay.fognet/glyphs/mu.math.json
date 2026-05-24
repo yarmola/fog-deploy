@@ -1,0 +1,593 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "mu.math",
+  "unicode": 181,
+  "advanceWidth": 570,
+  "advanceWidth_": [
+    {
+      "value": 570,
+      "explicit": true
+    },
+    {
+      "value": 586,
+      "explicit": true
+    }
+  ],
+  "lsb": 65,
+  "markColor": null,
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 165,
+          "y": -175,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -175,
+              "explicit": true
+            },
+            {
+              "value": -175,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 165,
+          "y": 530,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 65,
+          "y": 530,
+          "x_": [
+            {
+              "value": 65,
+              "explicit": true
+            },
+            {
+              "value": 53,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 65,
+          "y": -175,
+          "x_": [
+            {
+              "value": 65,
+              "explicit": true
+            },
+            {
+              "value": 53,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -175,
+              "explicit": true
+            },
+            {
+              "value": -175,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    },
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 434,
+          "y": 221,
+          "x_": [
+            {
+              "value": 434,
+              "explicit": true
+            },
+            {
+              "value": 400,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 221,
+              "explicit": true
+            },
+            {
+              "value": 226,
+              "explicit": true
+            }
+          ],
+          "type": "curve"
+        },
+        {
+          "x": 405,
+          "y": 221,
+          "x_": [
+            {
+              "value": 405,
+              "explicit": true
+            },
+            {
+              "value": 384,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 221,
+              "explicit": true
+            },
+            {
+              "value": 226,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 405,
+          "y": 127,
+          "x_": [
+            {
+              "value": 405,
+              "explicit": true
+            },
+            {
+              "value": 384,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 127,
+              "explicit": true
+            },
+            {
+              "value": 155,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 352,
+          "y": 78,
+          "x_": [
+            {
+              "value": 352,
+              "explicit": true
+            },
+            {
+              "value": 346,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 78,
+              "explicit": true
+            },
+            {
+              "value": 118,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 285,
+          "y": 78,
+          "x_": [
+            {
+              "value": 285,
+              "explicit": true
+            },
+            {
+              "value": 293,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 78,
+              "explicit": true
+            },
+            {
+              "value": 118,
+              "explicit": true
+            }
+          ],
+          "type": "curve"
+        },
+        {
+          "x": 218,
+          "y": 78,
+          "x_": [
+            {
+              "value": 218,
+              "explicit": true
+            },
+            {
+              "value": 240,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 78,
+              "explicit": true
+            },
+            {
+              "value": 118,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 165,
+          "y": 127,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 127,
+              "explicit": true
+            },
+            {
+              "value": 155,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 165,
+          "y": 221,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 221,
+              "explicit": true
+            },
+            {
+              "value": 226,
+              "explicit": true
+            }
+          ],
+          "type": "curve"
+        },
+        {
+          "x": 139,
+          "y": 198,
+          "x_": [
+            {
+              "value": 139,
+              "explicit": true
+            },
+            {
+              "value": 183,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 198,
+              "explicit": true
+            },
+            {
+              "value": 196,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 139,
+          "y": 70,
+          "x_": [
+            {
+              "value": 139,
+              "explicit": true
+            },
+            {
+              "value": 183,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 70,
+              "explicit": true
+            },
+            {
+              "value": 64,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 196,
+          "y": -10,
+          "x_": [
+            {
+              "value": 196,
+              "explicit": true
+            },
+            {
+              "value": 224,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -10,
+              "explicit": true
+            },
+            {
+              "value": -14,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 283,
+          "y": -10,
+          "x_": [
+            {
+              "value": 283,
+              "explicit": true
+            },
+            {
+              "value": 289,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -10,
+              "explicit": true
+            },
+            {
+              "value": -14,
+              "explicit": true
+            }
+          ],
+          "type": "curve"
+        },
+        {
+          "x": 371,
+          "y": -10,
+          "x_": [
+            {
+              "value": 371,
+              "explicit": true
+            },
+            {
+              "value": 355,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -10,
+              "explicit": true
+            },
+            {
+              "value": -14,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        },
+        {
+          "x": 434,
+          "y": 79,
+          "x_": [
+            {
+              "value": 434,
+              "explicit": true
+            },
+            {
+              "value": 400,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 79,
+              "explicit": true
+            },
+            {
+              "value": 73,
+              "explicit": true
+            }
+          ],
+          "type": "offcurve"
+        }
+      ]
+    },
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 505,
+          "y": 0,
+          "x_": [
+            {
+              "value": 505,
+              "explicit": true
+            },
+            {
+              "value": 533,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 0,
+              "explicit": true
+            },
+            {
+              "value": 0,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 505,
+          "y": 530,
+          "x_": [
+            {
+              "value": 505,
+              "explicit": true
+            },
+            {
+              "value": 533,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 405,
+          "y": 530,
+          "x_": [
+            {
+              "value": 405,
+              "explicit": true
+            },
+            {
+              "value": 384,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 405,
+          "y": 0,
+          "x_": [
+            {
+              "value": 405,
+              "explicit": true
+            },
+            {
+              "value": 384,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 0,
+              "explicit": true
+            },
+            {
+              "value": 0,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    }
+  ],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

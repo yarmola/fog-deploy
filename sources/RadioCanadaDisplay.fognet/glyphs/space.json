@@ -1,0 +1,27 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "space",
+  "unicode": 32,
+  "advanceWidth": 220,
+  "advanceWidth_": [
+    {
+      "value": 220,
+      "explicit": true
+    },
+    {
+      "value": 182,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

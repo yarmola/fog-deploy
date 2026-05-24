@@ -1,0 +1,168 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "Edotbelow",
+  "unicode": 7864,
+  "advanceWidth": 611,
+  "advanceWidth_": [
+    {
+      "value": 611,
+      "explicit": true
+    },
+    {
+      "value": 618,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [
+    {
+      "id": "c0e9c3ca-9a6b-4c95-b6fd-cbef8611cf02",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 0,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "E",
+      "xOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "id": "ea33acce-5e8e-4493-805c-9071360066e7",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 75,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "dotbelow",
+      "xOffset_": [
+        {
+          "value": 75,
+          "explicit": true
+        },
+        {
+          "value": 77,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

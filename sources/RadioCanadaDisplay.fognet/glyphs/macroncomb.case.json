@@ -1,0 +1,160 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "macroncomb.case",
+  "unicode": null,
+  "advanceWidth": 500,
+  "advanceWidth_": [
+    {
+      "value": 500,
+      "explicit": true
+    },
+    {
+      "value": 500,
+      "explicit": true
+    }
+  ],
+  "lsb": 92,
+  "markColor": null,
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 408,
+          "y": 753,
+          "x_": [
+            {
+              "value": 408,
+              "explicit": true
+            },
+            {
+              "value": 415,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 753,
+              "explicit": true
+            },
+            {
+              "value": 735,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 408,
+          "y": 837,
+          "x_": [
+            {
+              "value": 408,
+              "explicit": true
+            },
+            {
+              "value": 415,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 837,
+              "explicit": true
+            },
+            {
+              "value": 850,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 92,
+          "y": 837,
+          "x_": [
+            {
+              "value": 92,
+              "explicit": true
+            },
+            {
+              "value": 85,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 837,
+              "explicit": true
+            },
+            {
+              "value": 850,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 92,
+          "y": 753,
+          "x_": [
+            {
+              "value": 92,
+              "explicit": true
+            },
+            {
+              "value": 85,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 753,
+              "explicit": true
+            },
+            {
+              "value": 735,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    }
+  ],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [
+    {
+      "x": 250,
+      "y": 690,
+      "id": "6deeeb59-c0a1-491f-848e-aea0def0e239",
+      "x_": [
+        {
+          "value": 250,
+          "explicit": true
+        },
+        {
+          "value": 250,
+          "explicit": true
+        }
+      ],
+      "y_": [
+        {
+          "value": 690,
+          "explicit": true
+        },
+        {
+          "value": 690,
+          "explicit": true
+        }
+      ],
+      "name": "_top"
+    }
+  ],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

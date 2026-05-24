@@ -1,0 +1,168 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "Cdotaccent",
+  "unicode": 266,
+  "advanceWidth": 667,
+  "advanceWidth_": [
+    {
+      "value": 667,
+      "explicit": true
+    },
+    {
+      "value": 686,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [
+    {
+      "id": "dd8d17e3-0d96-4581-adb0-a3d6028fb203",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 0,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "C",
+      "xOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "id": "f06673f5-7849-4409-89f9-5fff86d96c07",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 95,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "dotaccentcomb.case",
+      "xOffset_": [
+        {
+          "value": 95,
+          "explicit": true
+        },
+        {
+          "value": 107,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

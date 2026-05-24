@@ -1,0 +1,168 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "Rcaron",
+  "unicode": 344,
+  "advanceWidth": 619,
+  "advanceWidth_": [
+    {
+      "value": 619,
+      "explicit": true
+    },
+    {
+      "value": 642,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [
+    {
+      "id": "6968ee64-d181-4842-95fd-78ea37b41d7b",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 0,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "R",
+      "xOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "id": "26a4bee2-173b-46be-a5b5-52e78c90bde3",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 74,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "caroncomb.case",
+      "xOffset_": [
+        {
+          "value": 74,
+          "explicit": true
+        },
+        {
+          "value": 79,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

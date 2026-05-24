@@ -1,0 +1,168 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "Uring",
+  "unicode": 366,
+  "advanceWidth": 675,
+  "advanceWidth_": [
+    {
+      "value": 675,
+      "explicit": true
+    },
+    {
+      "value": 693,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [
+    {
+      "id": "5ee850c1-c0de-4d5c-9f1a-daa945462ec6",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 0,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "U",
+      "xOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    },
+    {
+      "id": "d77a263c-617a-4175-924d-a1ded8a5ba88",
+      "xScale": 1,
+      "yScale": 1,
+      "xOffset": 87,
+      "xScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "xyScale": 0,
+      "yOffset": 0,
+      "yScale_": [
+        {
+          "value": 1,
+          "explicit": true
+        },
+        {
+          "value": 1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 0,
+      "baseName": "ringcomb.case",
+      "xOffset_": [
+        {
+          "value": 87,
+          "explicit": true
+        },
+        {
+          "value": 96,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

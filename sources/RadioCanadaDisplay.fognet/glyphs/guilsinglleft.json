@@ -1,0 +1,208 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "guilsinglleft",
+  "unicode": 8249,
+  "advanceWidth": 252,
+  "advanceWidth_": [
+    {
+      "value": 252,
+      "explicit": true
+    },
+    {
+      "value": 285,
+      "explicit": true
+    }
+  ],
+  "lsb": 20,
+  "markColor": null,
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 247,
+          "y": 80,
+          "x_": [
+            {
+              "value": 247,
+              "explicit": true
+            },
+            {
+              "value": 285,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 80,
+              "explicit": true
+            },
+            {
+              "value": 76,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 104,
+          "y": 290,
+          "x_": [
+            {
+              "value": 104,
+              "explicit": true
+            },
+            {
+              "value": 149,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 290,
+              "explicit": true
+            },
+            {
+              "value": 290,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 247,
+          "y": 500,
+          "x_": [
+            {
+              "value": 247,
+              "explicit": true
+            },
+            {
+              "value": 285,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 500,
+              "explicit": true
+            },
+            {
+              "value": 504,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 140,
+          "y": 500,
+          "x_": [
+            {
+              "value": 140,
+              "explicit": true
+            },
+            {
+              "value": 128,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 500,
+              "explicit": true
+            },
+            {
+              "value": 504,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 20,
+          "y": 323,
+          "x_": [
+            {
+              "value": 20,
+              "explicit": true
+            },
+            {
+              "value": 16,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 323,
+              "explicit": true
+            },
+            {
+              "value": 327,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 20,
+          "y": 257,
+          "x_": [
+            {
+              "value": 20,
+              "explicit": true
+            },
+            {
+              "value": 16,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 257,
+              "explicit": true
+            },
+            {
+              "value": 253,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 140,
+          "y": 80,
+          "x_": [
+            {
+              "value": 140,
+              "explicit": true
+            },
+            {
+              "value": 128,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 80,
+              "explicit": true
+            },
+            {
+              "value": 76,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    }
+  ],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

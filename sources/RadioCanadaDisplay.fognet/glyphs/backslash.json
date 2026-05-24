@@ -1,0 +1,133 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "backslash",
+  "unicode": 92,
+  "advanceWidth": 292,
+  "advanceWidth_": [
+    {
+      "value": 292,
+      "explicit": true
+    },
+    {
+      "value": 343,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 292,
+          "y": -120,
+          "x_": [
+            {
+              "value": 292,
+              "explicit": true
+            },
+            {
+              "value": 343,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -120,
+              "explicit": true
+            },
+            {
+              "value": -120,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 92,
+          "y": 770,
+          "x_": [
+            {
+              "value": 92,
+              "explicit": true
+            },
+            {
+              "value": 143,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 770,
+              "explicit": true
+            },
+            {
+              "value": 770,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 0,
+          "y": 770,
+          "x_": [
+            {
+              "value": 0,
+              "explicit": true
+            },
+            {
+              "value": 0,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 770,
+              "explicit": true
+            },
+            {
+              "value": 770,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 200,
+          "y": -120,
+          "x_": [
+            {
+              "value": 200,
+              "explicit": true
+            },
+            {
+              "value": 200,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": -120,
+              "explicit": true
+            },
+            {
+              "value": -120,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    }
+  ],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

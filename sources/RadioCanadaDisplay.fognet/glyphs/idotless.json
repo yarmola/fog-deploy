@@ -1,0 +1,186 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "idotless",
+  "unicode": 305,
+  "advanceWidth": 230,
+  "advanceWidth_": [
+    {
+      "value": 230,
+      "explicit": true
+    },
+    {
+      "value": 255,
+      "explicit": true
+    }
+  ],
+  "lsb": 65,
+  "markColor": null,
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "x": 165,
+          "y": 0,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 0,
+              "explicit": true
+            },
+            {
+              "value": 0,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 165,
+          "y": 530,
+          "x_": [
+            {
+              "value": 165,
+              "explicit": true
+            },
+            {
+              "value": 202,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 65,
+          "y": 530,
+          "x_": [
+            {
+              "value": 65,
+              "explicit": true
+            },
+            {
+              "value": 53,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 530,
+              "explicit": true
+            },
+            {
+              "value": 530,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        },
+        {
+          "x": 65,
+          "y": 0,
+          "x_": [
+            {
+              "value": 65,
+              "explicit": true
+            },
+            {
+              "value": 53,
+              "explicit": true
+            }
+          ],
+          "y_": [
+            {
+              "value": 0,
+              "explicit": true
+            },
+            {
+              "value": 0,
+              "explicit": true
+            }
+          ],
+          "type": "line"
+        }
+      ]
+    }
+  ],
+  "mask": [],
+  "components": [],
+  "guides": [],
+  "anchors": [
+    {
+      "x": 165,
+      "y": 0,
+      "id": "351e2721-7974-42d1-a792-806e781eaeab",
+      "x_": [
+        {
+          "value": 165,
+          "explicit": true
+        },
+        {
+          "value": 202,
+          "explicit": true
+        }
+      ],
+      "y_": [
+        {
+          "value": 0,
+          "explicit": true
+        },
+        {
+          "value": 0,
+          "explicit": true
+        }
+      ],
+      "name": "ogonek"
+    },
+    {
+      "x": 115,
+      "y": 530,
+      "id": "df910044-809f-4788-85ed-d52501b24263",
+      "x_": [
+        {
+          "value": 115,
+          "explicit": true
+        },
+        {
+          "value": 128,
+          "explicit": true
+        }
+      ],
+      "y_": [
+        {
+          "value": 530,
+          "explicit": true
+        },
+        {
+          "value": 530,
+          "explicit": true
+        }
+      ],
+      "name": "top"
+    }
+  ],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

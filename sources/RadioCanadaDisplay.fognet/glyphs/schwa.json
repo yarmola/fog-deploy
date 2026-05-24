@@ -1,0 +1,98 @@
+{
+  "format": "fognet.glyph/1",
+  "name": "schwa",
+  "unicode": 601,
+  "advanceWidth": 551,
+  "advanceWidth_": [
+    {
+      "value": 551,
+      "explicit": true
+    },
+    {
+      "value": 566,
+      "explicit": true
+    }
+  ],
+  "lsb": 0,
+  "markColor": null,
+  "contours": [],
+  "mask": [],
+  "components": [
+    {
+      "id": "388a9aa6-0b69-45b3-9cab-4d668236a650",
+      "xScale": -1,
+      "yScale": -1,
+      "xOffset": 551,
+      "xScale_": [
+        {
+          "value": -1,
+          "explicit": true
+        },
+        {
+          "value": -1,
+          "explicit": true
+        }
+      ],
+      "xyScale": -1.2246467991473532e-16,
+      "yOffset": 530,
+      "yScale_": [
+        {
+          "value": -1,
+          "explicit": true
+        },
+        {
+          "value": -1,
+          "explicit": true
+        }
+      ],
+      "yxScale": 1.2246467991473532e-16,
+      "baseName": "e",
+      "xOffset_": [
+        {
+          "value": 551,
+          "explicit": true
+        },
+        {
+          "value": 566,
+          "explicit": true
+        }
+      ],
+      "xyScale_": [
+        {
+          "value": -1.2246467991473532e-16,
+          "explicit": true
+        },
+        {
+          "value": -1.2246467991473532e-16,
+          "explicit": true
+        }
+      ],
+      "yOffset_": [
+        {
+          "value": 530,
+          "explicit": true
+        },
+        {
+          "value": 530,
+          "explicit": true
+        }
+      ],
+      "yxScale_": [
+        {
+          "value": 1.2246467991473532e-16,
+          "explicit": true
+        },
+        {
+          "value": 1.2246467991473532e-16,
+          "explicit": true
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "anchors": [],
+  "recipe": null,
+  "auto": false,
+  "metricLeft": "",
+  "metricRight": ""
+}

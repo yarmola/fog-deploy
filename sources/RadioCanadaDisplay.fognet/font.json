@@ -1,0 +1,8090 @@
+{
+  "format": "fognet.font/1",
+  "font": {
+    "name": "Radio Canada Display",
+    "familyName": "Radio Canada Display",
+    "styleName": "Regular",
+    "unitsPerEm": 1000,
+    "ascender": 715,
+    "ascender_": [],
+    "descender": -175,
+    "descender_": [],
+    "defaultTension": 0.6,
+    "italicAngle": null,
+    "italicAngle_": [],
+    "caretOffset": 0,
+    "caretOffset_": [],
+    "xHeight": 530,
+    "xHeight_": [],
+    "capHeight": 690,
+    "capHeight_": [],
+    "overshoot": 10,
+    "overshoot_": [],
+    "guides": [],
+    "interpolation": {
+      "axis": {
+        "tag": "wght",
+        "name": "Weight"
+      },
+      "masters": [
+        {
+          "id": "0EB46722-B91C-41F5-AE00-C58F8D8E3AB4",
+          "name": "Regular",
+          "location": 400
+        },
+        {
+          "id": "m001",
+          "name": "Bold",
+          "location": 700
+        }
+      ]
+    }
+  },
+  "editorState": {
+    "editor": {
+      "mode": "outline",
+      "tool": "selector",
+      "contextText": "A",
+      "kerningSort": "left",
+      "kerningFilter": "",
+      "focusedGlyphId": "2807a242-6c63-446b-93d7-5f49c32b8bd4",
+      "editingGlyphIds": [
+        "2807a242-6c63-446b-93d7-5f49c32b8bd4"
+      ],
+      "outlineViewport": {
+        "panX": -191.01935772848947,
+        "panY": -41.52099096976025,
+        "zoom": 0.49873358540320667
+      },
+      "previewViewport": {
+        "panX": 0,
+        "panY": 0,
+        "zoom": 1
+      },
+      "selectedGlyphIds": [
+        "2807a242-6c63-446b-93d7-5f49c32b8bd4"
+      ],
+      "focusedContextIndex": 0,
+      "kerningSortDirection": "asc",
+      "selectedKerningEntryIds": []
+    },
+    "version": 2,
+    "fontPanel": {
+      "cellSize": "md",
+      "sortMode": "unicode",
+      "searchQuery": "",
+      "sidebarWidth": 360,
+      "structureMode": true,
+      "selectedGlyphIds": [
+        "2807a242-6c63-446b-93d7-5f49c32b8bd4"
+      ],
+      "sidebarCollapsed": false,
+      "collapsedCategories": [],
+      "fontCategoryFilters": [],
+      "customFilterSections": []
+    },
+    "modePanels": {
+      "kerningTableWidth": 240,
+      "kerningTableCollapsed": false,
+      "editorContextCollapsed": false,
+      "kerningContextCollapsed": false
+    },
+    "undoHistory": {
+      "version": 1,
+      "redoStack": [],
+      "undoStack": [
+        {
+          "glyphId": "2807a242-6c63-446b-93d7-5f49c32b8bd4",
+          "description": "Move nodes",
+          "contoursAfter": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 514,
+                  "y": 191,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 183.6056338028169,
+                  "y": 388.6744913928012,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ],
+          "contoursBefore": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 514,
+                  "y": 191,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 287,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "glyphId": "2807a242-6c63-446b-93d7-5f49c32b8bd4",
+          "description": "Move nodes",
+          "contoursAfter": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 514,
+                  "y": 191,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 189.1768388106416,
+                  "y": 328.7840375586854,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 183.6056338028169,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 388.6744913928012,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ],
+          "contoursBefore": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 514,
+                  "y": 191,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 183.6056338028169,
+                  "y": 388.6744913928012,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 183.6056338028169,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 388.6744913928012,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "glyphId": "2807a242-6c63-446b-93d7-5f49c32b8bd4",
+          "description": "Move nodes",
+          "contoursAfter": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 535,
+                  "y": 128.84256583615138,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 189.1768388106416,
+                  "y": 328.7840375586854,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 189.1768388106416,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 328.7840375586854,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ],
+          "contoursBefore": [
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 645,
+                  "y": 0,
+                  "id": "fc08178f-8adf-41ad-9e44-6064d12d3791",
+                  "x_": [
+                    {
+                      "value": 645,
+                      "explicit": true
+                    },
+                    {
+                      "value": 675,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 406,
+                  "y": 690,
+                  "id": "f5d38f5f-f060-499d-9df1-d23511ad553d",
+                  "x_": [
+                    {
+                      "value": 406,
+                      "explicit": true
+                    },
+                    {
+                      "value": 454,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 304,
+                  "y": 690,
+                  "id": "9cf82311-bab6-4c5c-855c-6af163d89cc7",
+                  "x_": [
+                    {
+                      "value": 304,
+                      "explicit": true
+                    },
+                    {
+                      "value": 299,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 535,
+                  "y": 0,
+                  "id": "7436e516-7d6f-4a1b-bb1f-65b887c74a96",
+                  "x_": [
+                    {
+                      "value": 535,
+                      "explicit": true
+                    },
+                    {
+                      "value": 509,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 122,
+                  "y": 0,
+                  "id": "72d22935-ca1a-40b9-a778-4da7acd4d489",
+                  "x_": [
+                    {
+                      "value": 122,
+                      "explicit": true
+                    },
+                    {
+                      "value": 163,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 348,
+                  "y": 690,
+                  "id": "95f4efa7-b7fb-4861-932c-445275207f5c",
+                  "x_": [
+                    {
+                      "value": 348,
+                      "explicit": true
+                    },
+                    {
+                      "value": 367,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 254,
+                  "y": 690,
+                  "id": "c5e84883-0dc8-4817-a5ff-77a752d9fa50",
+                  "x_": [
+                    {
+                      "value": 254,
+                      "explicit": true
+                    },
+                    {
+                      "value": 221,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 690,
+                      "explicit": true
+                    },
+                    {
+                      "value": 690,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 15,
+                  "y": 0,
+                  "id": "63098611-05d9-4db3-9567-b0ead9fa1a74",
+                  "x_": [
+                    {
+                      "value": 15,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 0,
+                      "explicit": true
+                    },
+                    {
+                      "value": 0,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            },
+            {
+              "closed": true,
+              "points": [
+                {
+                  "x": 514,
+                  "y": 191,
+                  "id": "89181b57-2bc6-4440-9132-b6ba7359419f",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 514,
+                  "y": 287,
+                  "id": "f323727d-042d-487a-a289-dcde5cb6a5eb",
+                  "x_": [
+                    {
+                      "value": 514,
+                      "explicit": true
+                    },
+                    {
+                      "value": 521,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 287,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 189.1768388106416,
+                  "y": 328.7840375586854,
+                  "id": "54d647fa-c50c-4b13-885a-f92bafb31c85",
+                  "x_": [
+                    {
+                      "value": 189.1768388106416,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 328.7840375586854,
+                      "explicit": true
+                    },
+                    {
+                      "value": 295,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                },
+                {
+                  "x": 146,
+                  "y": 191,
+                  "id": "c25e2e68-8e6f-41fb-90a2-a3aa0975580d",
+                  "x_": [
+                    {
+                      "value": 146,
+                      "explicit": true
+                    },
+                    {
+                      "value": 153,
+                      "explicit": true
+                    }
+                  ],
+                  "y_": [
+                    {
+                      "value": 191,
+                      "explicit": true
+                    },
+                    {
+                      "value": 158,
+                      "explicit": true
+                    }
+                  ],
+                  "type": "line"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "viewOptions": {
+      "gridH": 100,
+      "gridV": 100,
+      "gridEnabled": false,
+      "gridOpacity": 0.5,
+      "maskVisible": false,
+      "guidesVisible": true,
+      "anchorsVisible": true,
+      "curvatureEnabled": false,
+      "fontAuditEnabled": false,
+      "centerActiveGlyph": false,
+      "powerNudgeEnabled": false,
+      "tunniLinesEnabled": false,
+      "placeholderVisible": false,
+      "smartGuidesEnabled": true,
+      "metricsWidgetEnabled": true,
+      "fontDimensionsVisible": true,
+      "measurementStemsEnabled": false,
+      "quickMeasurementEnabled": false,
+      "measurementCornersEnabled": false,
+      "measurementCountersEnabled": false,
+      "anchorInactiveLabelsVisible": true
+    }
+  },
+  "glyphOrder": [
+    {
+      "name": "A",
+      "file": "glyphs/A_.json"
+    },
+    {
+      "name": "Aacute",
+      "file": "glyphs/A_acute.json"
+    },
+    {
+      "name": "Abreve",
+      "file": "glyphs/A_breve.json"
+    },
+    {
+      "name": "Acircumflex",
+      "file": "glyphs/A_circumflex.json"
+    },
+    {
+      "name": "Adieresis",
+      "file": "glyphs/A_dieresis.json"
+    },
+    {
+      "name": "Adotbelow",
+      "file": "glyphs/A_dotbelow.json"
+    },
+    {
+      "name": "Agrave",
+      "file": "glyphs/A_grave.json"
+    },
+    {
+      "name": "Amacron",
+      "file": "glyphs/A_macron.json"
+    },
+    {
+      "name": "Aogonek",
+      "file": "glyphs/A_ogonek.json"
+    },
+    {
+      "name": "Aring",
+      "file": "glyphs/A_ring.json"
+    },
+    {
+      "name": "Aringacute",
+      "file": "glyphs/A_ringacute.json"
+    },
+    {
+      "name": "Atilde",
+      "file": "glyphs/A_tilde.json"
+    },
+    {
+      "name": "AE",
+      "file": "glyphs/A_E_.json"
+    },
+    {
+      "name": "AEacute",
+      "file": "glyphs/A_E_acute.json"
+    },
+    {
+      "name": "B",
+      "file": "glyphs/B_.json"
+    },
+    {
+      "name": "C",
+      "file": "glyphs/C_.json"
+    },
+    {
+      "name": "Cacute",
+      "file": "glyphs/C_acute.json"
+    },
+    {
+      "name": "Ccaron",
+      "file": "glyphs/C_caron.json"
+    },
+    {
+      "name": "Ccedilla",
+      "file": "glyphs/C_cedilla.json"
+    },
+    {
+      "name": "Ccircumflex",
+      "file": "glyphs/C_circumflex.json"
+    },
+    {
+      "name": "Cdotaccent",
+      "file": "glyphs/C_dotaccent.json"
+    },
+    {
+      "name": "D",
+      "file": "glyphs/D_.json"
+    },
+    {
+      "name": "Dcaron",
+      "file": "glyphs/D_caron.json"
+    },
+    {
+      "name": "Dcroat",
+      "file": "glyphs/D_croat.json"
+    },
+    {
+      "name": "Eth",
+      "file": "glyphs/E_th.json"
+    },
+    {
+      "name": "E",
+      "file": "glyphs/E_.json"
+    },
+    {
+      "name": "Eacute",
+      "file": "glyphs/E_acute.json"
+    },
+    {
+      "name": "Ebreve",
+      "file": "glyphs/E_breve.json"
+    },
+    {
+      "name": "Ecaron",
+      "file": "glyphs/E_caron.json"
+    },
+    {
+      "name": "Ecircumflex",
+      "file": "glyphs/E_circumflex.json"
+    },
+    {
+      "name": "Edieresis",
+      "file": "glyphs/E_dieresis.json"
+    },
+    {
+      "name": "Edotaccent",
+      "file": "glyphs/E_dotaccent.json"
+    },
+    {
+      "name": "Edotbelow",
+      "file": "glyphs/E_dotbelow.json"
+    },
+    {
+      "name": "Egrave",
+      "file": "glyphs/E_grave.json"
+    },
+    {
+      "name": "Emacron",
+      "file": "glyphs/E_macron.json"
+    },
+    {
+      "name": "Eogonek",
+      "file": "glyphs/E_ogonek.json"
+    },
+    {
+      "name": "Etilde",
+      "file": "glyphs/E_tilde.json"
+    },
+    {
+      "name": "Schwa",
+      "file": "glyphs/S_chwa.json"
+    },
+    {
+      "name": "F",
+      "file": "glyphs/F_.json"
+    },
+    {
+      "name": "G",
+      "file": "glyphs/G_.json"
+    },
+    {
+      "name": "Gbreve",
+      "file": "glyphs/G_breve.json"
+    },
+    {
+      "name": "Gcaron",
+      "file": "glyphs/G_caron.json"
+    },
+    {
+      "name": "Gcircumflex",
+      "file": "glyphs/G_circumflex.json"
+    },
+    {
+      "name": "Gcommaaccent",
+      "file": "glyphs/G_commaaccent.json"
+    },
+    {
+      "name": "Gdotaccent",
+      "file": "glyphs/G_dotaccent.json"
+    },
+    {
+      "name": "H",
+      "file": "glyphs/H_.json"
+    },
+    {
+      "name": "Hbar",
+      "file": "glyphs/H_bar.json"
+    },
+    {
+      "name": "Hcircumflex",
+      "file": "glyphs/H_circumflex.json"
+    },
+    {
+      "name": "I",
+      "file": "glyphs/I_.json"
+    },
+    {
+      "name": "IJ",
+      "file": "glyphs/I_J_.json"
+    },
+    {
+      "name": "Iacute",
+      "file": "glyphs/I_acute.json"
+    },
+    {
+      "name": "Ibreve",
+      "file": "glyphs/I_breve.json"
+    },
+    {
+      "name": "Icircumflex",
+      "file": "glyphs/I_circumflex.json"
+    },
+    {
+      "name": "Idieresis",
+      "file": "glyphs/I_dieresis.json"
+    },
+    {
+      "name": "Idotaccent",
+      "file": "glyphs/I_dotaccent.json"
+    },
+    {
+      "name": "Idotbelow",
+      "file": "glyphs/I_dotbelow.json"
+    },
+    {
+      "name": "Igrave",
+      "file": "glyphs/I_grave.json"
+    },
+    {
+      "name": "Imacron",
+      "file": "glyphs/I_macron.json"
+    },
+    {
+      "name": "Iogonek",
+      "file": "glyphs/I_ogonek.json"
+    },
+    {
+      "name": "Itilde",
+      "file": "glyphs/I_tilde.json"
+    },
+    {
+      "name": "J",
+      "file": "glyphs/J_.json"
+    },
+    {
+      "name": "Jcircumflex",
+      "file": "glyphs/J_circumflex.json"
+    },
+    {
+      "name": "K",
+      "file": "glyphs/K_.json"
+    },
+    {
+      "name": "Kcommaaccent",
+      "file": "glyphs/K_commaaccent.json"
+    },
+    {
+      "name": "L",
+      "file": "glyphs/L_.json"
+    },
+    {
+      "name": "Lacute",
+      "file": "glyphs/L_acute.json"
+    },
+    {
+      "name": "Lcaron",
+      "file": "glyphs/L_caron.json"
+    },
+    {
+      "name": "Lcommaaccent",
+      "file": "glyphs/L_commaaccent.json"
+    },
+    {
+      "name": "Ldot",
+      "file": "glyphs/L_dot.json"
+    },
+    {
+      "name": "Lslash",
+      "file": "glyphs/L_slash.json"
+    },
+    {
+      "name": "M",
+      "file": "glyphs/M_.json"
+    },
+    {
+      "name": "N",
+      "file": "glyphs/N_.json"
+    },
+    {
+      "name": "Nacute",
+      "file": "glyphs/N_acute.json"
+    },
+    {
+      "name": "Ncaron",
+      "file": "glyphs/N_caron.json"
+    },
+    {
+      "name": "Ncommaaccent",
+      "file": "glyphs/N_commaaccent.json"
+    },
+    {
+      "name": "Nhookleft",
+      "file": "glyphs/N_hookleft.json"
+    },
+    {
+      "name": "Ntilde",
+      "file": "glyphs/N_tilde.json"
+    },
+    {
+      "name": "Eng",
+      "file": "glyphs/E_ng.json"
+    },
+    {
+      "name": "O",
+      "file": "glyphs/O_.json"
+    },
+    {
+      "name": "Oacute",
+      "file": "glyphs/O_acute.json"
+    },
+    {
+      "name": "Obreve",
+      "file": "glyphs/O_breve.json"
+    },
+    {
+      "name": "Ocircumflex",
+      "file": "glyphs/O_circumflex.json"
+    },
+    {
+      "name": "Odieresis",
+      "file": "glyphs/O_dieresis.json"
+    },
+    {
+      "name": "Odotbelow",
+      "file": "glyphs/O_dotbelow.json"
+    },
+    {
+      "name": "Ograve",
+      "file": "glyphs/O_grave.json"
+    },
+    {
+      "name": "Ohungarumlaut",
+      "file": "glyphs/O_hungarumlaut.json"
+    },
+    {
+      "name": "Omacron",
+      "file": "glyphs/O_macron.json"
+    },
+    {
+      "name": "Oogonek",
+      "file": "glyphs/O_ogonek.json"
+    },
+    {
+      "name": "Oslash",
+      "file": "glyphs/O_slash.json"
+    },
+    {
+      "name": "Oslashacute",
+      "file": "glyphs/O_slashacute.json"
+    },
+    {
+      "name": "Otilde",
+      "file": "glyphs/O_tilde.json"
+    },
+    {
+      "name": "OE",
+      "file": "glyphs/O_E_.json"
+    },
+    {
+      "name": "P",
+      "file": "glyphs/P_.json"
+    },
+    {
+      "name": "Thorn",
+      "file": "glyphs/T_horn.json"
+    },
+    {
+      "name": "Q",
+      "file": "glyphs/Q_.json"
+    },
+    {
+      "name": "R",
+      "file": "glyphs/R_.json"
+    },
+    {
+      "name": "Racute",
+      "file": "glyphs/R_acute.json"
+    },
+    {
+      "name": "Rcaron",
+      "file": "glyphs/R_caron.json"
+    },
+    {
+      "name": "Rcedilla",
+      "file": "glyphs/R_cedilla.json"
+    },
+    {
+      "name": "S",
+      "file": "glyphs/S_.json"
+    },
+    {
+      "name": "Sacute",
+      "file": "glyphs/S_acute.json"
+    },
+    {
+      "name": "Scaron",
+      "file": "glyphs/S_caron.json"
+    },
+    {
+      "name": "Scedilla",
+      "file": "glyphs/S_cedilla.json"
+    },
+    {
+      "name": "Scircumflex",
+      "file": "glyphs/S_circumflex.json"
+    },
+    {
+      "name": "Scommaaccent",
+      "file": "glyphs/S_commaaccent.json"
+    },
+    {
+      "name": "Germandbls",
+      "file": "glyphs/G_ermandbls.json"
+    },
+    {
+      "name": "T",
+      "file": "glyphs/T_.json"
+    },
+    {
+      "name": "Tbar",
+      "file": "glyphs/T_bar.json"
+    },
+    {
+      "name": "Tcaron",
+      "file": "glyphs/T_caron.json"
+    },
+    {
+      "name": "Tcedilla",
+      "file": "glyphs/T_cedilla.json"
+    },
+    {
+      "name": "Tcommaaccent",
+      "file": "glyphs/T_commaaccent.json"
+    },
+    {
+      "name": "U",
+      "file": "glyphs/U_.json"
+    },
+    {
+      "name": "Uacute",
+      "file": "glyphs/U_acute.json"
+    },
+    {
+      "name": "Ubreve",
+      "file": "glyphs/U_breve.json"
+    },
+    {
+      "name": "Ucircumflex",
+      "file": "glyphs/U_circumflex.json"
+    },
+    {
+      "name": "Udieresis",
+      "file": "glyphs/U_dieresis.json"
+    },
+    {
+      "name": "Udotbelow",
+      "file": "glyphs/U_dotbelow.json"
+    },
+    {
+      "name": "Ugrave",
+      "file": "glyphs/U_grave.json"
+    },
+    {
+      "name": "Uhungarumlaut",
+      "file": "glyphs/U_hungarumlaut.json"
+    },
+    {
+      "name": "Umacron",
+      "file": "glyphs/U_macron.json"
+    },
+    {
+      "name": "Uogonek",
+      "file": "glyphs/U_ogonek.json"
+    },
+    {
+      "name": "Uring",
+      "file": "glyphs/U_ring.json"
+    },
+    {
+      "name": "Utilde",
+      "file": "glyphs/U_tilde.json"
+    },
+    {
+      "name": "V",
+      "file": "glyphs/V_.json"
+    },
+    {
+      "name": "W",
+      "file": "glyphs/W_.json"
+    },
+    {
+      "name": "Wacute",
+      "file": "glyphs/W_acute.json"
+    },
+    {
+      "name": "Wcircumflex",
+      "file": "glyphs/W_circumflex.json"
+    },
+    {
+      "name": "Wdieresis",
+      "file": "glyphs/W_dieresis.json"
+    },
+    {
+      "name": "Wgrave",
+      "file": "glyphs/W_grave.json"
+    },
+    {
+      "name": "X",
+      "file": "glyphs/X_.json"
+    },
+    {
+      "name": "Y",
+      "file": "glyphs/Y_.json"
+    },
+    {
+      "name": "Yacute",
+      "file": "glyphs/Y_acute.json"
+    },
+    {
+      "name": "Ycircumflex",
+      "file": "glyphs/Y_circumflex.json"
+    },
+    {
+      "name": "Ydieresis",
+      "file": "glyphs/Y_dieresis.json"
+    },
+    {
+      "name": "Ygrave",
+      "file": "glyphs/Y_grave.json"
+    },
+    {
+      "name": "Ymacron",
+      "file": "glyphs/Y_macron.json"
+    },
+    {
+      "name": "Ytilde",
+      "file": "glyphs/Y_tilde.json"
+    },
+    {
+      "name": "Z",
+      "file": "glyphs/Z_.json"
+    },
+    {
+      "name": "Zacute",
+      "file": "glyphs/Z_acute.json"
+    },
+    {
+      "name": "Zcaron",
+      "file": "glyphs/Z_caron.json"
+    },
+    {
+      "name": "Zdotaccent",
+      "file": "glyphs/Z_dotaccent.json"
+    },
+    {
+      "name": "a",
+      "file": "glyphs/a.json"
+    },
+    {
+      "name": "aacute",
+      "file": "glyphs/aacute.json"
+    },
+    {
+      "name": "abreve",
+      "file": "glyphs/abreve.json"
+    },
+    {
+      "name": "acircumflex",
+      "file": "glyphs/acircumflex.json"
+    },
+    {
+      "name": "adieresis",
+      "file": "glyphs/adieresis.json"
+    },
+    {
+      "name": "adotbelow",
+      "file": "glyphs/adotbelow.json"
+    },
+    {
+      "name": "agrave",
+      "file": "glyphs/agrave.json"
+    },
+    {
+      "name": "amacron",
+      "file": "glyphs/amacron.json"
+    },
+    {
+      "name": "aogonek",
+      "file": "glyphs/aogonek.json"
+    },
+    {
+      "name": "aring",
+      "file": "glyphs/aring.json"
+    },
+    {
+      "name": "aringacute",
+      "file": "glyphs/aringacute.json"
+    },
+    {
+      "name": "atilde",
+      "file": "glyphs/atilde.json"
+    },
+    {
+      "name": "ae",
+      "file": "glyphs/ae.json"
+    },
+    {
+      "name": "aeacute",
+      "file": "glyphs/aeacute.json"
+    },
+    {
+      "name": "b",
+      "file": "glyphs/b.json"
+    },
+    {
+      "name": "c",
+      "file": "glyphs/c.json"
+    },
+    {
+      "name": "cacute",
+      "file": "glyphs/cacute.json"
+    },
+    {
+      "name": "ccaron",
+      "file": "glyphs/ccaron.json"
+    },
+    {
+      "name": "ccedilla",
+      "file": "glyphs/ccedilla.json"
+    },
+    {
+      "name": "ccircumflex",
+      "file": "glyphs/ccircumflex.json"
+    },
+    {
+      "name": "cdotaccent",
+      "file": "glyphs/cdotaccent.json"
+    },
+    {
+      "name": "d",
+      "file": "glyphs/d.json"
+    },
+    {
+      "name": "dcaron",
+      "file": "glyphs/dcaron.json"
+    },
+    {
+      "name": "dcroat",
+      "file": "glyphs/dcroat.json"
+    },
+    {
+      "name": "eth",
+      "file": "glyphs/eth.json"
+    },
+    {
+      "name": "e",
+      "file": "glyphs/e.json"
+    },
+    {
+      "name": "eacute",
+      "file": "glyphs/eacute.json"
+    },
+    {
+      "name": "ebreve",
+      "file": "glyphs/ebreve.json"
+    },
+    {
+      "name": "ecaron",
+      "file": "glyphs/ecaron.json"
+    },
+    {
+      "name": "ecircumflex",
+      "file": "glyphs/ecircumflex.json"
+    },
+    {
+      "name": "edieresis",
+      "file": "glyphs/edieresis.json"
+    },
+    {
+      "name": "edotaccent",
+      "file": "glyphs/edotaccent.json"
+    },
+    {
+      "name": "edotbelow",
+      "file": "glyphs/edotbelow.json"
+    },
+    {
+      "name": "egrave",
+      "file": "glyphs/egrave.json"
+    },
+    {
+      "name": "emacron",
+      "file": "glyphs/emacron.json"
+    },
+    {
+      "name": "eogonek",
+      "file": "glyphs/eogonek.json"
+    },
+    {
+      "name": "etilde",
+      "file": "glyphs/etilde.json"
+    },
+    {
+      "name": "schwa",
+      "file": "glyphs/schwa.json"
+    },
+    {
+      "name": "f",
+      "file": "glyphs/f.json"
+    },
+    {
+      "name": "g",
+      "file": "glyphs/g.json"
+    },
+    {
+      "name": "gbreve",
+      "file": "glyphs/gbreve.json"
+    },
+    {
+      "name": "gcaron",
+      "file": "glyphs/gcaron.json"
+    },
+    {
+      "name": "gcircumflex",
+      "file": "glyphs/gcircumflex.json"
+    },
+    {
+      "name": "gcommaaccent",
+      "file": "glyphs/gcommaaccent.json"
+    },
+    {
+      "name": "gdotaccent",
+      "file": "glyphs/gdotaccent.json"
+    },
+    {
+      "name": "h",
+      "file": "glyphs/h.json"
+    },
+    {
+      "name": "hbar",
+      "file": "glyphs/hbar.json"
+    },
+    {
+      "name": "hcircumflex",
+      "file": "glyphs/hcircumflex.json"
+    },
+    {
+      "name": "i",
+      "file": "glyphs/i.json"
+    },
+    {
+      "name": "idotless",
+      "file": "glyphs/idotless.json"
+    },
+    {
+      "name": "iacute",
+      "file": "glyphs/iacute.json"
+    },
+    {
+      "name": "ibreve",
+      "file": "glyphs/ibreve.json"
+    },
+    {
+      "name": "icircumflex",
+      "file": "glyphs/icircumflex.json"
+    },
+    {
+      "name": "idieresis",
+      "file": "glyphs/idieresis.json"
+    },
+    {
+      "name": "idotaccent",
+      "file": "glyphs/idotaccent.json"
+    },
+    {
+      "name": "idotbelow",
+      "file": "glyphs/idotbelow.json"
+    },
+    {
+      "name": "igrave",
+      "file": "glyphs/igrave.json"
+    },
+    {
+      "name": "imacron",
+      "file": "glyphs/imacron.json"
+    },
+    {
+      "name": "iogonek",
+      "file": "glyphs/iogonek.json"
+    },
+    {
+      "name": "itilde",
+      "file": "glyphs/itilde.json"
+    },
+    {
+      "name": "ij",
+      "file": "glyphs/ij.json"
+    },
+    {
+      "name": "j",
+      "file": "glyphs/j.json"
+    },
+    {
+      "name": "jdotless",
+      "file": "glyphs/jdotless.json"
+    },
+    {
+      "name": "jcircumflex",
+      "file": "glyphs/jcircumflex.json"
+    },
+    {
+      "name": "k",
+      "file": "glyphs/k.json"
+    },
+    {
+      "name": "kcommaaccent",
+      "file": "glyphs/kcommaaccent.json"
+    },
+    {
+      "name": "kra",
+      "file": "glyphs/kra.json"
+    },
+    {
+      "name": "l",
+      "file": "glyphs/l.json"
+    },
+    {
+      "name": "lacute",
+      "file": "glyphs/lacute.json"
+    },
+    {
+      "name": "lcaron",
+      "file": "glyphs/lcaron.json"
+    },
+    {
+      "name": "lcommaaccent",
+      "file": "glyphs/lcommaaccent.json"
+    },
+    {
+      "name": "ldot",
+      "file": "glyphs/ldot.json"
+    },
+    {
+      "name": "lslash",
+      "file": "glyphs/lslash.json"
+    },
+    {
+      "name": "m",
+      "file": "glyphs/m.json"
+    },
+    {
+      "name": "n",
+      "file": "glyphs/n.json"
+    },
+    {
+      "name": "nacute",
+      "file": "glyphs/nacute.json"
+    },
+    {
+      "name": "napostrophe",
+      "file": "glyphs/napostrophe.json"
+    },
+    {
+      "name": "ncaron",
+      "file": "glyphs/ncaron.json"
+    },
+    {
+      "name": "ncommaaccent",
+      "file": "glyphs/ncommaaccent.json"
+    },
+    {
+      "name": "nhookleft",
+      "file": "glyphs/nhookleft.json"
+    },
+    {
+      "name": "ntilde",
+      "file": "glyphs/ntilde.json"
+    },
+    {
+      "name": "eng",
+      "file": "glyphs/eng.json"
+    },
+    {
+      "name": "o",
+      "file": "glyphs/o.json"
+    },
+    {
+      "name": "oacute",
+      "file": "glyphs/oacute.json"
+    },
+    {
+      "name": "obreve",
+      "file": "glyphs/obreve.json"
+    },
+    {
+      "name": "ocircumflex",
+      "file": "glyphs/ocircumflex.json"
+    },
+    {
+      "name": "odieresis",
+      "file": "glyphs/odieresis.json"
+    },
+    {
+      "name": "odotbelow",
+      "file": "glyphs/odotbelow.json"
+    },
+    {
+      "name": "ograve",
+      "file": "glyphs/ograve.json"
+    },
+    {
+      "name": "ohungarumlaut",
+      "file": "glyphs/ohungarumlaut.json"
+    },
+    {
+      "name": "omacron",
+      "file": "glyphs/omacron.json"
+    },
+    {
+      "name": "oogonek",
+      "file": "glyphs/oogonek.json"
+    },
+    {
+      "name": "oslash",
+      "file": "glyphs/oslash.json"
+    },
+    {
+      "name": "oslashacute",
+      "file": "glyphs/oslashacute.json"
+    },
+    {
+      "name": "otilde",
+      "file": "glyphs/otilde.json"
+    },
+    {
+      "name": "oe",
+      "file": "glyphs/oe.json"
+    },
+    {
+      "name": "p",
+      "file": "glyphs/p.json"
+    },
+    {
+      "name": "thorn",
+      "file": "glyphs/thorn.json"
+    },
+    {
+      "name": "q",
+      "file": "glyphs/q.json"
+    },
+    {
+      "name": "r",
+      "file": "glyphs/r.json"
+    },
+    {
+      "name": "racute",
+      "file": "glyphs/racute.json"
+    },
+    {
+      "name": "rcaron",
+      "file": "glyphs/rcaron.json"
+    },
+    {
+      "name": "rcedilla",
+      "file": "glyphs/rcedilla.json"
+    },
+    {
+      "name": "s",
+      "file": "glyphs/s.json"
+    },
+    {
+      "name": "sacute",
+      "file": "glyphs/sacute.json"
+    },
+    {
+      "name": "scaron",
+      "file": "glyphs/scaron.json"
+    },
+    {
+      "name": "scedilla",
+      "file": "glyphs/scedilla.json"
+    },
+    {
+      "name": "scircumflex",
+      "file": "glyphs/scircumflex.json"
+    },
+    {
+      "name": "scommaaccent",
+      "file": "glyphs/scommaaccent.json"
+    },
+    {
+      "name": "germandbls",
+      "file": "glyphs/germandbls.json"
+    },
+    {
+      "name": "t",
+      "file": "glyphs/t.json"
+    },
+    {
+      "name": "tbar",
+      "file": "glyphs/tbar.json"
+    },
+    {
+      "name": "tcaron",
+      "file": "glyphs/tcaron.json"
+    },
+    {
+      "name": "tcedilla",
+      "file": "glyphs/tcedilla.json"
+    },
+    {
+      "name": "tcommaaccent",
+      "file": "glyphs/tcommaaccent.json"
+    },
+    {
+      "name": "u",
+      "file": "glyphs/u.json"
+    },
+    {
+      "name": "uacute",
+      "file": "glyphs/uacute.json"
+    },
+    {
+      "name": "ubreve",
+      "file": "glyphs/ubreve.json"
+    },
+    {
+      "name": "ucircumflex",
+      "file": "glyphs/ucircumflex.json"
+    },
+    {
+      "name": "udieresis",
+      "file": "glyphs/udieresis.json"
+    },
+    {
+      "name": "udotbelow",
+      "file": "glyphs/udotbelow.json"
+    },
+    {
+      "name": "ugrave",
+      "file": "glyphs/ugrave.json"
+    },
+    {
+      "name": "uhungarumlaut",
+      "file": "glyphs/uhungarumlaut.json"
+    },
+    {
+      "name": "umacron",
+      "file": "glyphs/umacron.json"
+    },
+    {
+      "name": "uogonek",
+      "file": "glyphs/uogonek.json"
+    },
+    {
+      "name": "uring",
+      "file": "glyphs/uring.json"
+    },
+    {
+      "name": "utilde",
+      "file": "glyphs/utilde.json"
+    },
+    {
+      "name": "v",
+      "file": "glyphs/v.json"
+    },
+    {
+      "name": "w",
+      "file": "glyphs/w.json"
+    },
+    {
+      "name": "wacute",
+      "file": "glyphs/wacute.json"
+    },
+    {
+      "name": "wcircumflex",
+      "file": "glyphs/wcircumflex.json"
+    },
+    {
+      "name": "wdieresis",
+      "file": "glyphs/wdieresis.json"
+    },
+    {
+      "name": "wgrave",
+      "file": "glyphs/wgrave.json"
+    },
+    {
+      "name": "x",
+      "file": "glyphs/x.json"
+    },
+    {
+      "name": "y",
+      "file": "glyphs/y.json"
+    },
+    {
+      "name": "yacute",
+      "file": "glyphs/yacute.json"
+    },
+    {
+      "name": "ycircumflex",
+      "file": "glyphs/ycircumflex.json"
+    },
+    {
+      "name": "ydieresis",
+      "file": "glyphs/ydieresis.json"
+    },
+    {
+      "name": "ygrave",
+      "file": "glyphs/ygrave.json"
+    },
+    {
+      "name": "ymacron",
+      "file": "glyphs/ymacron.json"
+    },
+    {
+      "name": "ytilde",
+      "file": "glyphs/ytilde.json"
+    },
+    {
+      "name": "z",
+      "file": "glyphs/z.json"
+    },
+    {
+      "name": "zacute",
+      "file": "glyphs/zacute.json"
+    },
+    {
+      "name": "zcaron",
+      "file": "glyphs/zcaron.json"
+    },
+    {
+      "name": "zdotaccent",
+      "file": "glyphs/zdotaccent.json"
+    },
+    {
+      "name": "i.trk",
+      "file": "glyphs/i.trk.json"
+    },
+    {
+      "name": "f_f",
+      "file": "glyphs/f_f.json"
+    },
+    {
+      "name": "f_f_i",
+      "file": "glyphs/f_f_i.json"
+    },
+    {
+      "name": "f_f_ij",
+      "file": "glyphs/f_f_ij.json"
+    },
+    {
+      "name": "f_f_l",
+      "file": "glyphs/f_f_l.json"
+    },
+    {
+      "name": "f_i",
+      "file": "glyphs/f_i.json"
+    },
+    {
+      "name": "f_ij",
+      "file": "glyphs/f_ij.json"
+    },
+    {
+      "name": "f_l",
+      "file": "glyphs/f_l.json"
+    },
+    {
+      "name": "fi",
+      "file": "glyphs/fi.json"
+    },
+    {
+      "name": "fl",
+      "file": "glyphs/fl.json"
+    },
+    {
+      "name": "ordfeminine",
+      "file": "glyphs/ordfeminine.json"
+    },
+    {
+      "name": "ordmasculine",
+      "file": "glyphs/ordmasculine.json"
+    },
+    {
+      "name": "Delta",
+      "file": "glyphs/D_elta.json"
+    },
+    {
+      "name": "Omega",
+      "file": "glyphs/O_mega.json"
+    },
+    {
+      "name": "mu",
+      "file": "glyphs/mu.json"
+    },
+    {
+      "name": "pi",
+      "file": "glyphs/pi.json"
+    },
+    {
+      "name": "zero",
+      "file": "glyphs/zero.json"
+    },
+    {
+      "name": "one",
+      "file": "glyphs/one.json"
+    },
+    {
+      "name": "two",
+      "file": "glyphs/two.json"
+    },
+    {
+      "name": "three",
+      "file": "glyphs/three.json"
+    },
+    {
+      "name": "four",
+      "file": "glyphs/four.json"
+    },
+    {
+      "name": "five",
+      "file": "glyphs/five.json"
+    },
+    {
+      "name": "six",
+      "file": "glyphs/six.json"
+    },
+    {
+      "name": "seven",
+      "file": "glyphs/seven.json"
+    },
+    {
+      "name": "eight",
+      "file": "glyphs/eight.json"
+    },
+    {
+      "name": "nine",
+      "file": "glyphs/nine.json"
+    },
+    {
+      "name": "zero.tf",
+      "file": "glyphs/zero.tf.json"
+    },
+    {
+      "name": "one.tf",
+      "file": "glyphs/one.tf.json"
+    },
+    {
+      "name": "two.tf",
+      "file": "glyphs/two.tf.json"
+    },
+    {
+      "name": "three.tf",
+      "file": "glyphs/three.tf.json"
+    },
+    {
+      "name": "four.tf",
+      "file": "glyphs/four.tf.json"
+    },
+    {
+      "name": "five.tf",
+      "file": "glyphs/five.tf.json"
+    },
+    {
+      "name": "six.tf",
+      "file": "glyphs/six.tf.json"
+    },
+    {
+      "name": "seven.tf",
+      "file": "glyphs/seven.tf.json"
+    },
+    {
+      "name": "eight.tf",
+      "file": "glyphs/eight.tf.json"
+    },
+    {
+      "name": "nine.tf",
+      "file": "glyphs/nine.tf.json"
+    },
+    {
+      "name": "fraction",
+      "file": "glyphs/fraction.json"
+    },
+    {
+      "name": "onehalf",
+      "file": "glyphs/onehalf.json"
+    },
+    {
+      "name": "onequarter",
+      "file": "glyphs/onequarter.json"
+    },
+    {
+      "name": "threequarters",
+      "file": "glyphs/threequarters.json"
+    },
+    {
+      "name": "onesuperior",
+      "file": "glyphs/onesuperior.json"
+    },
+    {
+      "name": "twosuperior",
+      "file": "glyphs/twosuperior.json"
+    },
+    {
+      "name": "threesuperior",
+      "file": "glyphs/threesuperior.json"
+    },
+    {
+      "name": "space",
+      "file": "glyphs/space.json"
+    },
+    {
+      "name": "nbspace",
+      "file": "glyphs/nbspace.json"
+    },
+    {
+      "name": "CR",
+      "file": "glyphs/C_R_.json"
+    },
+    {
+      "name": "NULL",
+      "file": "glyphs/N_U_L_L_.json"
+    },
+    {
+      "name": ".notdef",
+      "file": "glyphs/_notdef.json"
+    },
+    {
+      "name": "space.tf",
+      "file": "glyphs/space.tf.json"
+    },
+    {
+      "name": "period",
+      "file": "glyphs/period.json"
+    },
+    {
+      "name": "comma",
+      "file": "glyphs/comma.json"
+    },
+    {
+      "name": "colon",
+      "file": "glyphs/colon.json"
+    },
+    {
+      "name": "semicolon",
+      "file": "glyphs/semicolon.json"
+    },
+    {
+      "name": "ellipsis",
+      "file": "glyphs/ellipsis.json"
+    },
+    {
+      "name": "exclam",
+      "file": "glyphs/exclam.json"
+    },
+    {
+      "name": "exclamdown",
+      "file": "glyphs/exclamdown.json"
+    },
+    {
+      "name": "question",
+      "file": "glyphs/question.json"
+    },
+    {
+      "name": "questiondown",
+      "file": "glyphs/questiondown.json"
+    },
+    {
+      "name": "periodcentered",
+      "file": "glyphs/periodcentered.json"
+    },
+    {
+      "name": "bullet",
+      "file": "glyphs/bullet.json"
+    },
+    {
+      "name": "asterisk",
+      "file": "glyphs/asterisk.json"
+    },
+    {
+      "name": "numbersign",
+      "file": "glyphs/numbersign.json"
+    },
+    {
+      "name": "slash",
+      "file": "glyphs/slash.json"
+    },
+    {
+      "name": "backslash",
+      "file": "glyphs/backslash.json"
+    },
+    {
+      "name": "periodcentered.loclCAT",
+      "file": "glyphs/periodcentered.loclC_A_T_.json"
+    },
+    {
+      "name": "period.tf",
+      "file": "glyphs/period.tf.json"
+    },
+    {
+      "name": "comma.tf",
+      "file": "glyphs/comma.tf.json"
+    },
+    {
+      "name": "colon.tf",
+      "file": "glyphs/colon.tf.json"
+    },
+    {
+      "name": "semicolon.tf",
+      "file": "glyphs/semicolon.tf.json"
+    },
+    {
+      "name": "periodcentered.loclCAT.case",
+      "file": "glyphs/periodcentered.loclC_A_T_.case.json"
+    },
+    {
+      "name": "hyphen",
+      "file": "glyphs/hyphen.json"
+    },
+    {
+      "name": "endash",
+      "file": "glyphs/endash.json"
+    },
+    {
+      "name": "emdash",
+      "file": "glyphs/emdash.json"
+    },
+    {
+      "name": "underscore",
+      "file": "glyphs/underscore.json"
+    },
+    {
+      "name": "parenleft",
+      "file": "glyphs/parenleft.json"
+    },
+    {
+      "name": "parenright",
+      "file": "glyphs/parenright.json"
+    },
+    {
+      "name": "braceleft",
+      "file": "glyphs/braceleft.json"
+    },
+    {
+      "name": "braceright",
+      "file": "glyphs/braceright.json"
+    },
+    {
+      "name": "bracketleft",
+      "file": "glyphs/bracketleft.json"
+    },
+    {
+      "name": "bracketright",
+      "file": "glyphs/bracketright.json"
+    },
+    {
+      "name": "quotesinglbase",
+      "file": "glyphs/quotesinglbase.json"
+    },
+    {
+      "name": "quotedblbase",
+      "file": "glyphs/quotedblbase.json"
+    },
+    {
+      "name": "quotedblleft",
+      "file": "glyphs/quotedblleft.json"
+    },
+    {
+      "name": "quotedblright",
+      "file": "glyphs/quotedblright.json"
+    },
+    {
+      "name": "quoteleft",
+      "file": "glyphs/quoteleft.json"
+    },
+    {
+      "name": "quoteright",
+      "file": "glyphs/quoteright.json"
+    },
+    {
+      "name": "guillemetleft",
+      "file": "glyphs/guillemetleft.json"
+    },
+    {
+      "name": "guillemetright",
+      "file": "glyphs/guillemetright.json"
+    },
+    {
+      "name": "guilsinglleft",
+      "file": "glyphs/guilsinglleft.json"
+    },
+    {
+      "name": "guilsinglright",
+      "file": "glyphs/guilsinglright.json"
+    },
+    {
+      "name": "quotedbl",
+      "file": "glyphs/quotedbl.json"
+    },
+    {
+      "name": "quotesingle",
+      "file": "glyphs/quotesingle.json"
+    },
+    {
+      "name": "florin",
+      "file": "glyphs/florin.json"
+    },
+    {
+      "name": "at",
+      "file": "glyphs/at.json"
+    },
+    {
+      "name": "ampersand",
+      "file": "glyphs/ampersand.json"
+    },
+    {
+      "name": "paragraph",
+      "file": "glyphs/paragraph.json"
+    },
+    {
+      "name": "section",
+      "file": "glyphs/section.json"
+    },
+    {
+      "name": "copyright",
+      "file": "glyphs/copyright.json"
+    },
+    {
+      "name": "registered",
+      "file": "glyphs/registered.json"
+    },
+    {
+      "name": "trademark",
+      "file": "glyphs/trademark.json"
+    },
+    {
+      "name": "degree",
+      "file": "glyphs/degree.json"
+    },
+    {
+      "name": "bar",
+      "file": "glyphs/bar.json"
+    },
+    {
+      "name": "brokenbar",
+      "file": "glyphs/brokenbar.json"
+    },
+    {
+      "name": "dagger",
+      "file": "glyphs/dagger.json"
+    },
+    {
+      "name": "litre",
+      "file": "glyphs/litre.json"
+    },
+    {
+      "name": "daggerdbl",
+      "file": "glyphs/daggerdbl.json"
+    },
+    {
+      "name": "estimated",
+      "file": "glyphs/estimated.json"
+    },
+    {
+      "name": "numero",
+      "file": "glyphs/numero.json"
+    },
+    {
+      "name": "cent",
+      "file": "glyphs/cent.json"
+    },
+    {
+      "name": "currency",
+      "file": "glyphs/currency.json"
+    },
+    {
+      "name": "dollar",
+      "file": "glyphs/dollar.json"
+    },
+    {
+      "name": "euro",
+      "file": "glyphs/euro.json"
+    },
+    {
+      "name": "sterling",
+      "file": "glyphs/sterling.json"
+    },
+    {
+      "name": "yen",
+      "file": "glyphs/yen.json"
+    },
+    {
+      "name": "bulletoperator",
+      "file": "glyphs/bulletoperator.json"
+    },
+    {
+      "name": "divisionslash",
+      "file": "glyphs/divisionslash.json"
+    },
+    {
+      "name": "plus",
+      "file": "glyphs/plus.json"
+    },
+    {
+      "name": "minus",
+      "file": "glyphs/minus.json"
+    },
+    {
+      "name": "multiply",
+      "file": "glyphs/multiply.json"
+    },
+    {
+      "name": "divide",
+      "file": "glyphs/divide.json"
+    },
+    {
+      "name": "equal",
+      "file": "glyphs/equal.json"
+    },
+    {
+      "name": "notequal",
+      "file": "glyphs/notequal.json"
+    },
+    {
+      "name": "greater",
+      "file": "glyphs/greater.json"
+    },
+    {
+      "name": "less",
+      "file": "glyphs/less.json"
+    },
+    {
+      "name": "greaterequal",
+      "file": "glyphs/greaterequal.json"
+    },
+    {
+      "name": "lessequal",
+      "file": "glyphs/lessequal.json"
+    },
+    {
+      "name": "plusminus",
+      "file": "glyphs/plusminus.json"
+    },
+    {
+      "name": "approxequal",
+      "file": "glyphs/approxequal.json"
+    },
+    {
+      "name": "asciitilde",
+      "file": "glyphs/asciitilde.json"
+    },
+    {
+      "name": "logicalnot",
+      "file": "glyphs/logicalnot.json"
+    },
+    {
+      "name": "asciicircum",
+      "file": "glyphs/asciicircum.json"
+    },
+    {
+      "name": "infinity",
+      "file": "glyphs/infinity.json"
+    },
+    {
+      "name": "integral",
+      "file": "glyphs/integral.json"
+    },
+    {
+      "name": "ohm",
+      "file": "glyphs/ohm.json"
+    },
+    {
+      "name": "increment",
+      "file": "glyphs/increment.json"
+    },
+    {
+      "name": "product",
+      "file": "glyphs/product.json"
+    },
+    {
+      "name": "summation",
+      "file": "glyphs/summation.json"
+    },
+    {
+      "name": "radical",
+      "file": "glyphs/radical.json"
+    },
+    {
+      "name": "mu.math",
+      "file": "glyphs/mu.math.json"
+    },
+    {
+      "name": "partialdiff",
+      "file": "glyphs/partialdiff.json"
+    },
+    {
+      "name": "percent",
+      "file": "glyphs/percent.json"
+    },
+    {
+      "name": "perthousand",
+      "file": "glyphs/perthousand.json"
+    },
+    {
+      "name": "lozenge",
+      "file": "glyphs/lozenge.json"
+    },
+    {
+      "name": "dieresiscomb",
+      "file": "glyphs/dieresiscomb.json"
+    },
+    {
+      "name": "dotaccentcomb",
+      "file": "glyphs/dotaccentcomb.json"
+    },
+    {
+      "name": "gravecomb",
+      "file": "glyphs/gravecomb.json"
+    },
+    {
+      "name": "acutecomb",
+      "file": "glyphs/acutecomb.json"
+    },
+    {
+      "name": "hungarumlautcomb",
+      "file": "glyphs/hungarumlautcomb.json"
+    },
+    {
+      "name": "caroncomb.alt",
+      "file": "glyphs/caroncomb.alt.json"
+    },
+    {
+      "name": "circumflexcomb",
+      "file": "glyphs/circumflexcomb.json"
+    },
+    {
+      "name": "caroncomb",
+      "file": "glyphs/caroncomb.json"
+    },
+    {
+      "name": "brevecomb",
+      "file": "glyphs/brevecomb.json"
+    },
+    {
+      "name": "ringcomb",
+      "file": "glyphs/ringcomb.json"
+    },
+    {
+      "name": "tildecomb",
+      "file": "glyphs/tildecomb.json"
+    },
+    {
+      "name": "macroncomb",
+      "file": "glyphs/macroncomb.json"
+    },
+    {
+      "name": "commaaccent",
+      "file": "glyphs/commaaccent.json"
+    },
+    {
+      "name": "commaaccentcomb",
+      "file": "glyphs/commaaccentcomb.json"
+    },
+    {
+      "name": "cedillacomb",
+      "file": "glyphs/cedillacomb.json"
+    },
+    {
+      "name": "ogonekcomb",
+      "file": "glyphs/ogonekcomb.json"
+    },
+    {
+      "name": "commaaccent.alt",
+      "file": "glyphs/commaaccent.alt.json"
+    },
+    {
+      "name": "dieresiscomb.case",
+      "file": "glyphs/dieresiscomb.case.json"
+    },
+    {
+      "name": "dotaccentcomb.case",
+      "file": "glyphs/dotaccentcomb.case.json"
+    },
+    {
+      "name": "gravecomb.case",
+      "file": "glyphs/gravecomb.case.json"
+    },
+    {
+      "name": "acutecomb.case",
+      "file": "glyphs/acutecomb.case.json"
+    },
+    {
+      "name": "hungarumlautcomb.case",
+      "file": "glyphs/hungarumlautcomb.case.json"
+    },
+    {
+      "name": "circumflexcomb.case",
+      "file": "glyphs/circumflexcomb.case.json"
+    },
+    {
+      "name": "caroncomb.case",
+      "file": "glyphs/caroncomb.case.json"
+    },
+    {
+      "name": "brevecomb.case",
+      "file": "glyphs/brevecomb.case.json"
+    },
+    {
+      "name": "ringcomb.case",
+      "file": "glyphs/ringcomb.case.json"
+    },
+    {
+      "name": "tildecomb.case",
+      "file": "glyphs/tildecomb.case.json"
+    },
+    {
+      "name": "macroncomb.case",
+      "file": "glyphs/macroncomb.case.json"
+    },
+    {
+      "name": "dieresis",
+      "file": "glyphs/dieresis.json"
+    },
+    {
+      "name": "dotaccent",
+      "file": "glyphs/dotaccent.json"
+    },
+    {
+      "name": "grave",
+      "file": "glyphs/grave.json"
+    },
+    {
+      "name": "acute",
+      "file": "glyphs/acute.json"
+    },
+    {
+      "name": "hungarumlaut",
+      "file": "glyphs/hungarumlaut.json"
+    },
+    {
+      "name": "circumflex",
+      "file": "glyphs/circumflex.json"
+    },
+    {
+      "name": "macronmod",
+      "file": "glyphs/macronmod.json"
+    },
+    {
+      "name": "caron",
+      "file": "glyphs/caron.json"
+    },
+    {
+      "name": "breve",
+      "file": "glyphs/breve.json"
+    },
+    {
+      "name": "ring",
+      "file": "glyphs/ring.json"
+    },
+    {
+      "name": "tilde",
+      "file": "glyphs/tilde.json"
+    },
+    {
+      "name": "macron",
+      "file": "glyphs/macron.json"
+    },
+    {
+      "name": "cedilla",
+      "file": "glyphs/cedilla.json"
+    },
+    {
+      "name": "ogonek",
+      "file": "glyphs/ogonek.json"
+    },
+    {
+      "name": "caron.alt",
+      "file": "glyphs/caron.alt.json"
+    },
+    {
+      "name": "IJacute",
+      "file": "glyphs/I_J_acute.json"
+    },
+    {
+      "name": "dotbelow",
+      "file": "glyphs/dotbelow.json"
+    },
+    {
+      "name": "gem",
+      "file": "glyphs/gem.json"
+    },
+    {
+      "name": "ijacute",
+      "file": "glyphs/ijacute.json"
+    },
+    {
+      "name": "macronmodcomb",
+      "file": "glyphs/macronmodcomb.json"
+    }
+  ],
+  "kerningClasses": [
+    {
+      "name": "_a",
+      "side": "left",
+      "glyphNames": [
+        "periodcentered",
+        "bullet",
+        "hyphen",
+        "endash",
+        "emdash"
+      ]
+    },
+    {
+      "name": "_A",
+      "side": "left",
+      "glyphNames": [
+        "A",
+        "Aacute",
+        "Abreve",
+        "Acircumflex",
+        "Adieresis",
+        "Adotbelow",
+        "Agrave",
+        "Amacron",
+        "Aogonek",
+        "Aring",
+        "Aringacute",
+        "Atilde",
+        "Delta",
+        "increment"
+      ]
+    },
+    {
+      "name": "_b",
+      "side": "left",
+      "glyphNames": [
+        "onesuperior",
+        "twosuperior",
+        "threesuperior",
+        "asterisk",
+        "trademark"
+      ]
+    },
+    {
+      "name": "_B",
+      "side": "left",
+      "glyphNames": [
+        "B"
+      ]
+    },
+    {
+      "name": "_c",
+      "side": "left",
+      "glyphNames": [
+        "c",
+        "cacute",
+        "ccaron",
+        "ccedilla",
+        "ccircumflex",
+        "cdotaccent"
+      ]
+    },
+    {
+      "name": "_C",
+      "side": "left",
+      "glyphNames": [
+        "C",
+        "Cacute",
+        "Ccaron",
+        "Ccedilla",
+        "Ccircumflex",
+        "Cdotaccent"
+      ]
+    },
+    {
+      "name": "_D",
+      "side": "left",
+      "glyphNames": [
+        "Oslash",
+        "Oslashacute"
+      ]
+    },
+    {
+      "name": "_dcaron",
+      "side": "left",
+      "glyphNames": [
+        "dcaron"
+      ]
+    },
+    {
+      "name": "_E",
+      "side": "left",
+      "glyphNames": [
+        "AE",
+        "AEacute",
+        "E",
+        "Eacute",
+        "Ebreve",
+        "Ecaron",
+        "Ecircumflex",
+        "Edieresis",
+        "Edotaccent",
+        "Edotbelow",
+        "Egrave",
+        "Emacron",
+        "Eogonek",
+        "Etilde",
+        "OE"
+      ]
+    },
+    {
+      "name": "_f",
+      "side": "left",
+      "glyphNames": [
+        "f",
+        "f_f"
+      ]
+    },
+    {
+      "name": "_F",
+      "side": "left",
+      "glyphNames": [
+        "F"
+      ]
+    },
+    {
+      "name": "_G",
+      "side": "left",
+      "glyphNames": [
+        "G",
+        "Gbreve",
+        "Gcaron",
+        "Gcircumflex",
+        "Gcommaaccent",
+        "Gdotaccent"
+      ]
+    },
+    {
+      "name": "_H",
+      "side": "left",
+      "glyphNames": [
+        "H",
+        "Hcircumflex",
+        "I",
+        "Iacute",
+        "Ibreve",
+        "Icircumflex",
+        "Idieresis",
+        "Idotaccent",
+        "Idotbelow",
+        "Igrave",
+        "Imacron",
+        "Iogonek",
+        "Itilde",
+        "M",
+        "N",
+        "Nacute",
+        "Ncaron",
+        "Ncommaaccent",
+        "Nhookleft",
+        "Ntilde",
+        "Eng"
+      ]
+    },
+    {
+      "name": "_i",
+      "side": "left",
+      "glyphNames": [
+        "i",
+        "idotless",
+        "iacute",
+        "ibreve",
+        "icircumflex",
+        "idieresis",
+        "idotbelow",
+        "igrave",
+        "imacron",
+        "iogonek",
+        "itilde",
+        "u",
+        "uacute",
+        "ubreve",
+        "ucircumflex",
+        "udieresis",
+        "udotbelow",
+        "ugrave",
+        "uhungarumlaut",
+        "umacron",
+        "uogonek",
+        "uring",
+        "utilde",
+        "f_f_i",
+        "f_i",
+        "fi"
+      ]
+    },
+    {
+      "name": "_I",
+      "side": "left",
+      "glyphNames": [
+        "colon",
+        "semicolon"
+      ]
+    },
+    {
+      "name": "_J",
+      "side": "left",
+      "glyphNames": [
+        "guillemetright",
+        "guilsinglright"
+      ]
+    },
+    {
+      "name": "_K",
+      "side": "left",
+      "glyphNames": [
+        "guillemetleft",
+        "guilsinglleft"
+      ]
+    },
+    {
+      "name": "_l",
+      "side": "left",
+      "glyphNames": [
+        "d",
+        "l",
+        "lacute",
+        "lcommaaccent",
+        "f_f_l",
+        "f_l",
+        "fl"
+      ]
+    },
+    {
+      "name": "_L",
+      "side": "left",
+      "glyphNames": [
+        "L",
+        "Lacute",
+        "Lcaron",
+        "Lcommaaccent",
+        "Lslash"
+      ]
+    },
+    {
+      "name": "_lcaron",
+      "side": "left",
+      "glyphNames": [
+        "lcaron"
+      ]
+    },
+    {
+      "name": "_M",
+      "side": "left",
+      "glyphNames": [
+        "oslash",
+        "oslashacute"
+      ]
+    },
+    {
+      "name": "_n",
+      "side": "left",
+      "glyphNames": [
+        "a",
+        "aacute",
+        "abreve",
+        "acircumflex",
+        "adieresis",
+        "adotbelow",
+        "agrave",
+        "amacron",
+        "aogonek",
+        "aring",
+        "aringacute",
+        "atilde",
+        "h",
+        "hbar",
+        "hcircumflex",
+        "m",
+        "n",
+        "nacute",
+        "napostrophe",
+        "ncaron",
+        "ncommaaccent",
+        "nhookleft",
+        "ntilde",
+        "eng"
+      ]
+    },
+    {
+      "name": "_N",
+      "side": "left",
+      "glyphNames": [
+        "quotedblleft",
+        "quotedblright",
+        "quoteleft",
+        "quoteright",
+        "quotedbl",
+        "quotesingle"
+      ]
+    },
+    {
+      "name": "_o",
+      "side": "left",
+      "glyphNames": [
+        "ae",
+        "aeacute",
+        "b",
+        "e",
+        "eacute",
+        "ebreve",
+        "ecaron",
+        "ecircumflex",
+        "edieresis",
+        "edotaccent",
+        "edotbelow",
+        "egrave",
+        "emacron",
+        "eogonek",
+        "etilde",
+        "schwa",
+        "o",
+        "oacute",
+        "obreve",
+        "ocircumflex",
+        "odieresis",
+        "odotbelow",
+        "ograve",
+        "ohungarumlaut",
+        "omacron",
+        "oogonek",
+        "otilde",
+        "oe",
+        "p",
+        "thorn"
+      ]
+    },
+    {
+      "name": "_O",
+      "side": "left",
+      "glyphNames": [
+        "D",
+        "Dcaron",
+        "Dcroat",
+        "Eth",
+        "Schwa",
+        "O",
+        "Oacute",
+        "Obreve",
+        "Ocircumflex",
+        "Odieresis",
+        "Odotbelow",
+        "Ograve",
+        "Ohungarumlaut",
+        "Omacron",
+        "Oogonek",
+        "Otilde",
+        "Q"
+      ]
+    },
+    {
+      "name": "_P",
+      "side": "left",
+      "glyphNames": [
+        "P"
+      ]
+    },
+    {
+      "name": "_q",
+      "side": "left",
+      "glyphNames": [
+        "g",
+        "gbreve",
+        "gcaron",
+        "gcircumflex",
+        "gcommaaccent",
+        "gdotaccent",
+        "ij",
+        "j",
+        "jdotless",
+        "jcircumflex",
+        "q",
+        "f_f_ij",
+        "f_ij",
+        "ijacute"
+      ]
+    },
+    {
+      "name": "_Q",
+      "side": "left",
+      "glyphNames": [
+        "period",
+        "comma",
+        "ellipsis",
+        "underscore",
+        "quotesinglbase",
+        "quotedblbase"
+      ]
+    },
+    {
+      "name": "_r",
+      "side": "left",
+      "glyphNames": [
+        "r",
+        "racute",
+        "rcaron",
+        "rcedilla"
+      ]
+    },
+    {
+      "name": "_R",
+      "side": "left",
+      "glyphNames": [
+        "R",
+        "Racute",
+        "Rcaron",
+        "Rcedilla"
+      ]
+    },
+    {
+      "name": "_s",
+      "side": "left",
+      "glyphNames": [
+        "s",
+        "sacute",
+        "scaron",
+        "scedilla",
+        "scircumflex",
+        "scommaaccent"
+      ]
+    },
+    {
+      "name": "_S",
+      "side": "left",
+      "glyphNames": [
+        "S",
+        "Sacute",
+        "Scaron",
+        "Scedilla",
+        "Scircumflex",
+        "Scommaaccent"
+      ]
+    },
+    {
+      "name": "_t",
+      "side": "left",
+      "glyphNames": [
+        "t",
+        "tbar",
+        "tcedilla",
+        "tcommaaccent"
+      ]
+    },
+    {
+      "name": "_T",
+      "side": "left",
+      "glyphNames": [
+        "T",
+        "Tbar",
+        "Tcaron",
+        "Tcedilla",
+        "Tcommaaccent"
+      ]
+    },
+    {
+      "name": "_tcaron",
+      "side": "left",
+      "glyphNames": [
+        "tcaron"
+      ]
+    },
+    {
+      "name": "_U",
+      "side": "left",
+      "glyphNames": [
+        "IJ",
+        "J",
+        "Jcircumflex",
+        "U",
+        "Uacute",
+        "Ubreve",
+        "Ucircumflex",
+        "Udieresis",
+        "Udotbelow",
+        "Ugrave",
+        "Uhungarumlaut",
+        "Umacron",
+        "Uogonek",
+        "Uring",
+        "Utilde",
+        "IJacute"
+      ]
+    },
+    {
+      "name": "_v",
+      "side": "left",
+      "glyphNames": [
+        "v",
+        "y",
+        "yacute",
+        "ycircumflex",
+        "ydieresis",
+        "ygrave",
+        "ymacron",
+        "ytilde"
+      ]
+    },
+    {
+      "name": "_V",
+      "side": "left",
+      "glyphNames": [
+        "V"
+      ]
+    },
+    {
+      "name": "_w",
+      "side": "left",
+      "glyphNames": [
+        "w",
+        "wacute",
+        "wcircumflex",
+        "wdieresis",
+        "wgrave"
+      ]
+    },
+    {
+      "name": "_W",
+      "side": "left",
+      "glyphNames": [
+        "W",
+        "Wacute",
+        "Wcircumflex",
+        "Wdieresis",
+        "Wgrave"
+      ]
+    },
+    {
+      "name": "_x",
+      "side": "left",
+      "glyphNames": [
+        "k",
+        "kcommaaccent",
+        "kra",
+        "x"
+      ]
+    },
+    {
+      "name": "_X",
+      "side": "left",
+      "glyphNames": [
+        "K",
+        "Kcommaaccent",
+        "X"
+      ]
+    },
+    {
+      "name": "_Y",
+      "side": "left",
+      "glyphNames": [
+        "Y",
+        "Yacute",
+        "Ycircumflex",
+        "Ydieresis",
+        "Ygrave",
+        "Ymacron",
+        "Ytilde"
+      ]
+    },
+    {
+      "name": "_z",
+      "side": "left",
+      "glyphNames": [
+        "z",
+        "zacute",
+        "zcaron",
+        "zdotaccent"
+      ]
+    },
+    {
+      "name": "_Z",
+      "side": "left",
+      "glyphNames": [
+        "Z",
+        "Zacute",
+        "Zcaron",
+        "Zdotaccent"
+      ]
+    },
+    {
+      "name": "_a",
+      "side": "right",
+      "glyphNames": [
+        "a",
+        "aacute",
+        "abreve",
+        "acircumflex",
+        "adieresis",
+        "adotbelow",
+        "agrave",
+        "amacron",
+        "aogonek",
+        "aring",
+        "aringacute",
+        "atilde",
+        "ae",
+        "aeacute"
+      ]
+    },
+    {
+      "name": "_A",
+      "side": "right",
+      "glyphNames": [
+        "A",
+        "Aacute",
+        "Abreve",
+        "Acircumflex",
+        "Adieresis",
+        "Adotbelow",
+        "Agrave",
+        "Amacron",
+        "Aogonek",
+        "Aring",
+        "Aringacute",
+        "Atilde",
+        "Delta",
+        "increment"
+      ]
+    },
+    {
+      "name": "_B",
+      "side": "right",
+      "glyphNames": [
+        "AE",
+        "AEacute"
+      ]
+    },
+    {
+      "name": "_C",
+      "side": "right",
+      "glyphNames": [
+        "Oslash",
+        "Oslashacute"
+      ]
+    },
+    {
+      "name": "_D",
+      "side": "right",
+      "glyphNames": [
+        "colon",
+        "semicolon"
+      ]
+    },
+    {
+      "name": "_E",
+      "side": "right",
+      "glyphNames": [
+        "guillemetright",
+        "guilsinglright"
+      ]
+    },
+    {
+      "name": "_f",
+      "side": "right",
+      "glyphNames": [
+        "f",
+        "f_f",
+        "f_f_i",
+        "f_f_ij",
+        "f_f_l",
+        "f_i",
+        "f_ij",
+        "f_l",
+        "fi",
+        "fl"
+      ]
+    },
+    {
+      "name": "_F",
+      "side": "right",
+      "glyphNames": [
+        "guillemetleft",
+        "guilsinglleft"
+      ]
+    },
+    {
+      "name": "_G",
+      "side": "right",
+      "glyphNames": [
+        "oslash",
+        "oslashacute"
+      ]
+    },
+    {
+      "name": "_H",
+      "side": "right",
+      "glyphNames": [
+        "B",
+        "D",
+        "Dcaron",
+        "E",
+        "Eacute",
+        "Ebreve",
+        "Ecaron",
+        "Ecircumflex",
+        "Edieresis",
+        "Edotaccent",
+        "Edotbelow",
+        "Egrave",
+        "Emacron",
+        "Eogonek",
+        "Etilde",
+        "F",
+        "H",
+        "Hcircumflex",
+        "I",
+        "IJ",
+        "Iacute",
+        "Ibreve",
+        "Icircumflex",
+        "Idieresis",
+        "Idotaccent",
+        "Idotbelow",
+        "Igrave",
+        "Imacron",
+        "Iogonek",
+        "Itilde",
+        "K",
+        "Kcommaaccent",
+        "L",
+        "Lacute",
+        "Lcaron",
+        "Lcommaaccent",
+        "Ldot",
+        "Lslash",
+        "M",
+        "N",
+        "Nacute",
+        "Ncaron",
+        "Ncommaaccent",
+        "Nhookleft",
+        "Ntilde",
+        "Eng",
+        "P",
+        "Thorn",
+        "R",
+        "Racute",
+        "Rcaron",
+        "Rcedilla",
+        "IJacute"
+      ]
+    },
+    {
+      "name": "_I",
+      "side": "right",
+      "glyphNames": [
+        "quotedblleft",
+        "quotedblright",
+        "quoteleft",
+        "quoteright",
+        "quotedbl",
+        "quotesingle"
+      ]
+    },
+    {
+      "name": "_j",
+      "side": "right",
+      "glyphNames": [
+        "j",
+        "jdotless",
+        "jcircumflex",
+        "nhookleft"
+      ]
+    },
+    {
+      "name": "_J",
+      "side": "right",
+      "glyphNames": [
+        "J",
+        "Jcircumflex"
+      ]
+    },
+    {
+      "name": "_K",
+      "side": "right",
+      "glyphNames": [
+        "period",
+        "comma",
+        "ellipsis",
+        "underscore",
+        "quotesinglbase",
+        "quotedblbase"
+      ]
+    },
+    {
+      "name": "_l",
+      "side": "right",
+      "glyphNames": [
+        "b",
+        "h",
+        "hcircumflex",
+        "k",
+        "kcommaaccent",
+        "l",
+        "lacute",
+        "lcaron",
+        "lcommaaccent",
+        "ldot"
+      ]
+    },
+    {
+      "name": "_L",
+      "side": "right",
+      "glyphNames": [
+        "periodcentered",
+        "bullet",
+        "hyphen",
+        "endash",
+        "emdash"
+      ]
+    },
+    {
+      "name": "_M",
+      "side": "right",
+      "glyphNames": [
+        "onesuperior",
+        "twosuperior",
+        "threesuperior",
+        "asterisk",
+        "trademark"
+      ]
+    },
+    {
+      "name": "_n",
+      "side": "right",
+      "glyphNames": [
+        "i",
+        "idotless",
+        "iacute",
+        "ibreve",
+        "icircumflex",
+        "idieresis",
+        "idotbelow",
+        "igrave",
+        "imacron",
+        "iogonek",
+        "itilde",
+        "ij",
+        "kra",
+        "m",
+        "n",
+        "nacute",
+        "ncaron",
+        "ncommaaccent",
+        "ntilde",
+        "eng",
+        "r",
+        "racute",
+        "rcaron",
+        "rcedilla",
+        "ijacute"
+      ]
+    },
+    {
+      "name": "_o",
+      "side": "right",
+      "glyphNames": [
+        "c",
+        "cacute",
+        "ccaron",
+        "ccedilla",
+        "ccircumflex",
+        "cdotaccent",
+        "d",
+        "dcaron",
+        "dcroat",
+        "e",
+        "eacute",
+        "ebreve",
+        "ecaron",
+        "ecircumflex",
+        "edieresis",
+        "edotaccent",
+        "edotbelow",
+        "egrave",
+        "emacron",
+        "eogonek",
+        "etilde",
+        "schwa",
+        "g",
+        "gbreve",
+        "gcaron",
+        "gcircumflex",
+        "gcommaaccent",
+        "gdotaccent",
+        "o",
+        "oacute",
+        "obreve",
+        "ocircumflex",
+        "odieresis",
+        "odotbelow",
+        "ograve",
+        "ohungarumlaut",
+        "omacron",
+        "oogonek",
+        "otilde",
+        "oe",
+        "q"
+      ]
+    },
+    {
+      "name": "_O",
+      "side": "right",
+      "glyphNames": [
+        "C",
+        "Cacute",
+        "Ccaron",
+        "Ccedilla",
+        "Ccircumflex",
+        "Cdotaccent",
+        "Schwa",
+        "G",
+        "Gbreve",
+        "Gcaron",
+        "Gcircumflex",
+        "Gcommaaccent",
+        "Gdotaccent",
+        "O",
+        "Oacute",
+        "Obreve",
+        "Ocircumflex",
+        "Odieresis",
+        "Odotbelow",
+        "Ograve",
+        "Ohungarumlaut",
+        "Omacron",
+        "Oogonek",
+        "Otilde",
+        "OE",
+        "Q"
+      ]
+    },
+    {
+      "name": "_p",
+      "side": "right",
+      "glyphNames": [
+        "p"
+      ]
+    },
+    {
+      "name": "_s",
+      "side": "right",
+      "glyphNames": [
+        "s",
+        "sacute",
+        "scaron",
+        "scedilla",
+        "scircumflex",
+        "scommaaccent"
+      ]
+    },
+    {
+      "name": "_S",
+      "side": "right",
+      "glyphNames": [
+        "S",
+        "Sacute",
+        "Scaron",
+        "Scedilla",
+        "Scircumflex",
+        "Scommaaccent"
+      ]
+    },
+    {
+      "name": "_t",
+      "side": "right",
+      "glyphNames": [
+        "t",
+        "tbar",
+        "tcaron",
+        "tcedilla",
+        "tcommaaccent"
+      ]
+    },
+    {
+      "name": "_T",
+      "side": "right",
+      "glyphNames": [
+        "T",
+        "Tbar",
+        "Tcaron",
+        "Tcedilla",
+        "Tcommaaccent"
+      ]
+    },
+    {
+      "name": "_u",
+      "side": "right",
+      "glyphNames": [
+        "u",
+        "uacute",
+        "ubreve",
+        "ucircumflex",
+        "udieresis",
+        "udotbelow",
+        "ugrave",
+        "uhungarumlaut",
+        "umacron",
+        "uogonek",
+        "uring",
+        "utilde"
+      ]
+    },
+    {
+      "name": "_U",
+      "side": "right",
+      "glyphNames": [
+        "U",
+        "Uacute",
+        "Ubreve",
+        "Ucircumflex",
+        "Udieresis",
+        "Udotbelow",
+        "Ugrave",
+        "Uhungarumlaut",
+        "Umacron",
+        "Uogonek",
+        "Uring",
+        "Utilde"
+      ]
+    },
+    {
+      "name": "_v",
+      "side": "right",
+      "glyphNames": [
+        "v",
+        "y",
+        "yacute",
+        "ycircumflex",
+        "ydieresis",
+        "ygrave",
+        "ymacron",
+        "ytilde"
+      ]
+    },
+    {
+      "name": "_V",
+      "side": "right",
+      "glyphNames": [
+        "V"
+      ]
+    },
+    {
+      "name": "_w",
+      "side": "right",
+      "glyphNames": [
+        "w",
+        "wacute",
+        "wcircumflex",
+        "wdieresis",
+        "wgrave"
+      ]
+    },
+    {
+      "name": "_W",
+      "side": "right",
+      "glyphNames": [
+        "W",
+        "Wacute",
+        "Wcircumflex",
+        "Wdieresis",
+        "Wgrave"
+      ]
+    },
+    {
+      "name": "_x",
+      "side": "right",
+      "glyphNames": [
+        "x"
+      ]
+    },
+    {
+      "name": "_X",
+      "side": "right",
+      "glyphNames": [
+        "X"
+      ]
+    },
+    {
+      "name": "_Y",
+      "side": "right",
+      "glyphNames": [
+        "Y",
+        "Yacute",
+        "Ycircumflex",
+        "Ydieresis",
+        "Ygrave",
+        "Ymacron",
+        "Ytilde"
+      ]
+    },
+    {
+      "name": "_z",
+      "side": "right",
+      "glyphNames": [
+        "z",
+        "zacute",
+        "zcaron",
+        "zdotaccent"
+      ]
+    },
+    {
+      "name": "_Z",
+      "side": "right",
+      "glyphNames": [
+        "Z",
+        "Zacute",
+        "Zcaron",
+        "Zdotaccent"
+      ]
+    }
+  ],
+  "kerning": [
+    {
+      "left": "_a",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_X",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_Y",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_Z",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_f",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_x",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "Dcroat",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "eth",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_A",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_B",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_J",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_t",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_v",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "_w",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_b",
+      "right": "eth",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_c",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_dcaron",
+      "right": "_H",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_dcaron",
+      "right": "_l",
+      "value": 80,
+      "value_": []
+    },
+    {
+      "left": "_dcaron",
+      "right": "_n",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "_F",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "_I",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "_K",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "_L",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "_M",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "ibreve",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "icircumflex",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "idieresis",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "igrave",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "imacron",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "itilde",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_f",
+      "right": "slash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_lcaron",
+      "right": "_H",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_lcaron",
+      "right": "_l",
+      "value": 80,
+      "value_": []
+    },
+    {
+      "left": "_lcaron",
+      "right": "_n",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_n",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_n",
+      "right": "backslash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_o",
+      "right": "_F",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_o",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_o",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_q",
+      "right": "_j",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_r",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_r",
+      "right": "_K",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_r",
+      "right": "_L",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_r",
+      "right": "_M",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_r",
+      "right": "slash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_s",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_t",
+      "right": "_L",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_t",
+      "right": "_M",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_tcaron",
+      "right": "_H",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_tcaron",
+      "right": "_l",
+      "value": 100,
+      "value_": []
+    },
+    {
+      "left": "_tcaron",
+      "right": "_n",
+      "value": 60,
+      "value_": []
+    },
+    {
+      "left": "_v",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_v",
+      "right": "_K",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_v",
+      "right": "_M",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_v",
+      "right": "slash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_w",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_w",
+      "right": "_K",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_w",
+      "right": "_M",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_x",
+      "right": "_K",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_x",
+      "right": "_L",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_x",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_x",
+      "right": "backslash",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_z",
+      "right": "_L",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_z",
+      "right": "backslash",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_I",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_M",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_T",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_U",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_V",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_W",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_Y",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_w",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "backslash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "Germandbls",
+      "right": "question",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_A",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_B",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_J",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_K",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_L",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_S",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_T",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_X",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_Y",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "Thorn",
+      "right": "_Z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_T",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_V",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_W",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_Y",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_j",
+      "value": 90,
+      "value_": []
+    },
+    {
+      "left": "backslash",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "dcaron",
+      "right": "_E",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "dcaron",
+      "right": "_K",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_I",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_K",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_L",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_M",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_O",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_T",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_U",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_V",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_W",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_Y",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_f",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_s",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_t",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_u",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_v",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_w",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "backslash",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_A",
+      "right": "question",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_B",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_M",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_Y",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_v",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_B",
+      "right": "backslash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_A",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_B",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_X",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_C",
+      "right": "_Y",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_D",
+      "right": "_A",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_D",
+      "right": "_B",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_E",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_E",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_E",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_A",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_B",
+      "value": -90,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_E",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_J",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_K",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_X",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_Y",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_Z",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_n",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_o",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_p",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_s",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_u",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_w",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_x",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "ibreve",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "icircumflex",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "idieresis",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "igrave",
+      "value": 0,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "imacron",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "itilde",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_F",
+      "right": "slash",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_G",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_G",
+      "right": "_V",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_G",
+      "right": "_Y",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_I",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_I",
+      "right": "_Y",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_B",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_T",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_V",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_X",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_Y",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_Z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_J",
+      "right": "_o",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_K",
+      "right": "_T",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_K",
+      "right": "_f",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_K",
+      "right": "_t",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_F",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_I",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_K",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_L",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_M",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_O",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_T",
+      "value": -70,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_U",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_V",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_W",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_X",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_Y",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_t",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_u",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_v",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "_w",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "backslash",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "periodcentered.loclCAT.case",
+      "value": -180,
+      "value_": []
+    },
+    {
+      "left": "_L",
+      "right": "question",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_A",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_B",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_J",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_K",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_T",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_V",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_W",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_X",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_Y",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_f",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_t",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_v",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "_w",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_N",
+      "right": "eth",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_A",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_B",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_I",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_K",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_T",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_X",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_Y",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "_Z",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "backslash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_O",
+      "right": "slash",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_A",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_B",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_J",
+      "value": -70,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_K",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_V",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_W",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_X",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_Y",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_s",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_P",
+      "right": "slash",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_A",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_B",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_I",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_J",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_T",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_V",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_W",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_X",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_Y",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_f",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_j",
+      "value": 50,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_t",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_v",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_w",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Q",
+      "right": "_x",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_B",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_J",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_L",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_V",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_W",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_Y",
+      "value": -15,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_s",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_R",
+      "right": "_v",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_S",
+      "right": "_B",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_S",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_S",
+      "right": "_V",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_S",
+      "right": "_Y",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_A",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_B",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_C",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_E",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_F",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_I",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_J",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_K",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_L",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_O",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_V",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_W",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_X",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_Z",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_a",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_n",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_o",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_p",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_s",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_u",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_v",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_w",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_x",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "Germandbls",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "ibreve",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "icircumflex",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "idieresis",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "igrave",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "imacron",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "itilde",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "_T",
+      "right": "slash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_U",
+      "right": "_A",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_U",
+      "right": "_B",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_A",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_B",
+      "value": -90,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_C",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_D",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_F",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_J",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_K",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_L",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_O",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_S",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_Z",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_a",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_n",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_o",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_p",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_s",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_u",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_v",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_w",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_x",
+      "value": -25,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "Germandbls",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "ibreve",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "icircumflex",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "idieresis",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "igrave",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "imacron",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "itilde",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_V",
+      "right": "slash",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_A",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_B",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_C",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_F",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_J",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_K",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_L",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_T",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_a",
+      "value": -15,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_n",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_o",
+      "value": -15,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_p",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_s",
+      "value": -15,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_u",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_v",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_x",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "_z",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "Germandbls",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "ibreve",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "icircumflex",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "idieresis",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "igrave",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "imacron",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "itilde",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_W",
+      "right": "slash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_B",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_F",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_J",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_K",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_L",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_O",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_a",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_o",
+      "value": -15,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_s",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_u",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "_w",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "ibreve",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "idieresis",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_X",
+      "right": "imacron",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_A",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_B",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_C",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_D",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_F",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_I",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_J",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_K",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_L",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_O",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_S",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_a",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_n",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_o",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_p",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_s",
+      "value": -25,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_u",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_x",
+      "value": -25,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "Germandbls",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "ibreve",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "icircumflex",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "idieresis",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "igrave",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "imacron",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "itilde",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "_Y",
+      "right": "slash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_F",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_L",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_T",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_V",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_o",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_v",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "_Z",
+      "right": "_w",
+      "value": -5,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_A",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_B",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_J",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "_a",
+      "right": "_T",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "dcaron",
+      "right": "_L",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "dcaron",
+      "right": "_M",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "dcaron",
+      "right": "backslash",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "eth",
+      "right": "_I",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "eth",
+      "right": "_L",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "eth",
+      "right": "backslash",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "four",
+      "right": "seven",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "germandbls",
+      "right": "_I",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "germandbls",
+      "right": "_M",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "germandbls",
+      "right": "backslash",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "germandbls",
+      "right": "question",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "iacute",
+      "right": "_Y",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "ibreve",
+      "right": "_T",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "ibreve",
+      "right": "_V",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "ibreve",
+      "right": "_W",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "ibreve",
+      "right": "_X",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "ibreve",
+      "right": "_Y",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "icircumflex",
+      "right": "_T",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "icircumflex",
+      "right": "_V",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "icircumflex",
+      "right": "_W",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "icircumflex",
+      "right": "_Y",
+      "value": 10,
+      "value_": []
+    },
+    {
+      "left": "idieresis",
+      "right": "_T",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "idieresis",
+      "right": "_V",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "idieresis",
+      "right": "_W",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "idieresis",
+      "right": "_X",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "idieresis",
+      "right": "_Y",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "imacron",
+      "right": "_T",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "imacron",
+      "right": "_V",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "imacron",
+      "right": "_W",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "imacron",
+      "right": "_X",
+      "value": 20,
+      "value_": []
+    },
+    {
+      "left": "imacron",
+      "right": "_Y",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "itilde",
+      "right": "_T",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "itilde",
+      "right": "_V",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "itilde",
+      "right": "_W",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "itilde",
+      "right": "_X",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "itilde",
+      "right": "_Y",
+      "value": 40,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_J",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_O",
+      "value": -60,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_T",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_U",
+      "value": -70,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_V",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_W",
+      "value": -50,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_Y",
+      "value": -100,
+      "value_": []
+    },
+    {
+      "left": "questiondown",
+      "right": "_j",
+      "value": 30,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "eight",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "four",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "seven",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "six",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "three",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "two",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "seven",
+      "right": "zero",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_A",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_B",
+      "value": -80,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_J",
+      "value": -40,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_O",
+      "value": -10,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_x",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "_z",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "slash",
+      "right": "eth",
+      "value": -30,
+      "value_": []
+    },
+    {
+      "left": "two",
+      "right": "four",
+      "value": -20,
+      "value_": []
+    },
+    {
+      "left": "two",
+      "right": "seven",
+      "value": -10,
+      "value_": []
+    }
+  ],
+  "layoutArtifacts": [
+    {
+      "sourceFormat": "glyphs",
+      "artifactType": "import_provenance",
+      "data": {
+        "ref": "main",
+        "path": "sources/RadioCanadaDisplay.glyphs",
+        "repo": "fog-deploy",
+        "owner": "yarmola",
+        "provider": "github",
+        "commitSha": "c05b1d1faf7eb8074fbc6bb492c5f75d46745b2d",
+        "bundleType": "glyphs"
+      }
+    }
+  ]
+}
